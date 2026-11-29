@@ -2,97 +2,95 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-11-28: daily check, compiled from dated news search results. Source
+// 2026-11-29: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-11-28',
-  issuedAt: '2026-11-28T05:59:18Z',
+  date: '2026-11-29',
+  issuedAt: '2026-11-29T05:58:43Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber, top of band; not red. An unidentified drone briefly entered Latvian airspace near Ludza on 27 Nov; NATO Baltic Air Policing jets were scrambled (Euronews, Militarnyi; origin not stated). Romania scrambled F-18s over possible drones near Tulcea on 26 Nov (single source). No new Polish incursion; NATO has made no decision on Poland's request to down Russian missiles over Ukraine (Romania reluctant); Poland plans an eastern-border restriction zone by late December or early January. Russia struck Ukraine again overnight 26–27 Nov (155 drones; 6 killed over the day; outages in 6 oblasts); Zelensky warns a new mass strike is being prepared. Kyiv proposed a Black Sea ceasefire on 27 Nov. Peskov says Russia is not interested in widening the war. No Oreshnik use; no new ship strikes in Romanian or Bulgarian waters. IISS: Russia-linked sabotage in Europe up 16% in the year to Sept 2026.",
+      note: "Amber, mid-to-top of band; not red. The mass missile strike Zelensky warned of has not yet come: overnight into 28 Nov Russia used 162 drones only, hitting a Kyiv substation and thermal plants (about 10 killed, 7 in Nizhyn); Ukraine has barred media reporting on infrastructure damage. Ukraine sent ~460 drones toward the Moscow region on 27–28 Nov (Russian count) and hit the Novoshakhtinsk refinery again. Latvia drone incursion on 27 Nov confirmed (Danish jets scrambled, alert lifted after 25 minutes); Estonia issued drone warnings. No crossings into Poland, Romania or Moldova on 27–29 Nov; NATO has not decided on Poland's request. No formal Russian answer to Kyiv's Black Sea ceasefire offer. No Oreshnik use; no new ship strikes off Romania or Bulgaria. Taiwan: 33 PLA aircraft on its 28 Nov local-election day.",
       sources: [
-        'https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace',
-        'https://militarnyi.com/en/news/poland-calls-on-nato-to-shoot-down-russian-missiles-over-ukraine-alliance-seeks-to-avoid-crossing-this-line/',
-        'https://kyivindependent.com/russian-attacks-kill-6-injure-25-across-ukraine-over-past-day-power-outages-across-6-oblasts/',
-        'https://aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy',
+        'https://en.lb.ua/news/2026/11/28/51862_russia_attacks_ukraine_162.html',
+        'https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10',
+        'https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/',
+        'https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, close to amber. No US statement, launch preparations or NOTAMs for the reported nuclear-armed satellite. Putin commissioned the Yasen-M submarine Perm on 27 Nov, said to carry Zircon missiles as standard (single source). No Grom exercise, ICBM or SLBM launch, or deployment change. North Korea: Kim's call for wider tactical-nuclear deployment is a policy direction; no new deployment or test reported.",
+      note: "Green, close to amber. No US on-record statement, launch preparations or NOTAMs for the reported nuclear-armed satellite (only the DIA's October assessment); Zakharova calls the reports 'absurd'. The Yasen-M submarine Perm, first standard Zircon carrier, was commissioned on 27 Nov for the Pacific Fleet (planned capability, not an alert change). No Grom exercise, strategic launch or deployment change.",
       sources: [
-        'https://militarnyi.com/en/news/russia-has-nuclear-satellite-ready-for-launch-by-end-of-2026-german-space-command-warns/',
-        'https://thebostonreport.com/2026/11/27/putin-perm-yasen-m-submarine-zircon',
-        'https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261126/north-koreas-kim-urges-wider-tactical-nuclear-weapons-deployment-on-facility-tour-kcna-says',
+        'https://www.latintimes.com/russia-nuclear-antisatellite-weapon-december-2026-601723',
+        'https://www.bairdmaritime.com/security/naval/naval-submersibles/russia-commissions-perm-zircon-submarine',
+        'https://militarnyi.com/en/news/russia-receives-nuclear-submarine-perm-first-standard-carrier-of-zircon-missiles/',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green, no change. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states; only local alerts in Latvia (Ludza, Balvi) and Tulcea, Romania.",
+      note: "Green, no change. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states; only brief local drone alerts in Latvia and Estonia on 27 Nov.",
       sources: [
         'https://www.babs.admin.ch/en',
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green, borderline. Russia has still not counter-expelled after Denmark's attaché deadline (~27 Nov). Correction: the Cyprus expulsion of two Russian diplomats rests on anonymous Cypriot officials and Moscow denies it. Trump's 'pull back' message referred to his in-person talk with Putin in Shenzhen, not a new call; Putin is 'welcome' at the 14–15 Dec G20 but may not attend. Kushner says Russia accepted a watered-down US security-guarantee proposal in return for freezing the front (single source). Prisoner swap still not carried out. No closures, ordered departures or 'leave now' advice.",
+      note: "Green, borderline. No Russian counter-expulsion yet over the Danish attaché (in 2022 Moscow answered after about four weeks); Cyprus expulsions unconfirmed and denied by Russia. Correction: Kushner's claim (20 Nov) that Russia is comfortable with Article-5-like guarantees for Ukraine was rejected by Moscow on 21 Nov as 'unacceptable'. Prisoner swap: lists still being agreed; Ukraine received 250 bodies on 26 Nov (repatriation, not a swap). No Putin–Trump call since 9 Oct; Putin's G20 attendance undecided. No new closures or ordered departures; the US repeats its standing 'leave Iran immediately' advice.",
       sources: [
-        'https://tass.com/politics/2223819',
-        'https://time.com/article/2026/11/26/trump-warns-putin-russia-to-pull-back-military-aggression-europe-ukraine-war/',
-        'https://wisevoter.com/world/us/2026/11/27/trump-putin-welcome-g20-summit-florida',
-        'https://kyivindependent.com/large-scale-prisoner-exchange-agreed-as-2nd-day-of-abu-dhabi-talks-concludes-umerov-says/',
+        'https://www.zerohedge.com/geopolitical/russia-shoots-down-kushner-article-5-ukraine-unacceptable',
+        'https://nikvesti.com/en/news/politics/326995-russia-has-already-agreed-to-portion-of-the-ukrainian-prisoners-of-war',
+        'https://www.washingtontimes.com/news/2026/nov/26/trump-tells-putin-pull-back-military-aggression-europe-negotiate-deal/',
+        'https://ir.usembassy.gov/security-alert-iran-november-24-2026/',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, holding. Medvedev's 'preventive nuclear attack' article remains the week's strongest nuclear statement (he adds there is no 'immediate necessity'). The Kremlin deflected Trump and Rutte's warning, blaming Kyiv for widening the war to the Mediterranean and Baltic. Putin calls retaliation for refinery strikes 'inevitable' (conventional). Kim's 26 Nov nuclear-expansion statement; South Korea says it takes it seriously; China says its position is unchanged. Nothing new from Lavrov or Ryabkov.",
+      note: "Amber, holding. No new and sharper nuclear statements on 27–29 Nov. Medvedev's 'preventive nuclear strike' article (23 Nov) remains the high-water mark; Putin spoke of 'weapons with global reach' at the Perm commissioning; Kushner says Putin showed 'restraint' by not using nuclear weapons. Kim's 26 Nov tactical-nuclear expansion call. Trump: if Iran strikes resume 'we will definitely hit Pickaxe Mountain'. No ultimatums.",
       sources: [
-        'https://www.foxnews.com/world/russia-warns-preventive-nuclear-attack-medvedev-claims-ukraine-nato-crossed-line',
-        'https://kyivindependent.com/trump-tells-putin-to-pull-back-all-military-aggression-across-europe/',
-        'https://tass.com/politics/2224231',
-        'https://www.cnbc.com/2026/11/26/north-korea-kim-nuclear-weapons-expansion.html',
+        'https://www.manilatimes.net/2026/11/28/world/putin-unveils-new-nuclear-submarine/2479319',
+        'https://www.cnn.com/2026/11/26/world/putin-restraint-nuclear-ukraine-kushner-intl',
+        'https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-presses-wider-nuclear-deployment-rcna611419',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber, steady. New: a drone sighting stopped all flights at Cologne/Bonn airport for about 2.5 hours on the night of 27–28 Nov (no attribution). Spain's 29 Nov election faces Russian 'Matryoshka' impersonation of news outlets; Spain has activated its coordination network; no cyberattack on election systems so far. Ransomware at French hospitals (Guadeloupe, Bordeaux). No new hoax wave, GPS jamming, cable or grid incident on 26–28 Nov.",
+      note: "Amber, steady. The Cologne/Bonn drone stoppage (27–28 Nov, ~2.5 h) has no attribution and no follow-up. Spain votes today with an election-security network in place against cyberattacks and disinformation; no incident reported yet. Germany has formally blamed Russia for the Leipzig drone-bomb plot. No new cable, pipeline or grid incidents (a 'Baltic cable' piece dated 16 Nov describes 2024 cuts).",
       sources: [
-        'https://www.derbund.ch/drohne-legt-flughafen-koeln-bonn-2-5-stunden-lahm-567234057494',
-        'https://www.nau.ch/news/ausland/flugbetrieb-in-kolnbonn-nach-drohnensichtung-gestoppt-67208211',
-        'https://www.euronews.com/2026/11/23/spains-29-november-election-shielding-the-vote-from-hybrid-threats-and-disinformation',
+        'https://dronexl.co/2026/11/28/cologne-bonn-airport-drone-sighting-flights-halted-two-and-a-half-hours/',
+        'https://www.democrata.es/politica/interior-pone-en-marcha-la-red-de-seguridad-para-anticipar-riesgos-como-ciberataques-y-desinformacion-el-29n/',
+        'https://www.latintimes.com/germany-formally-blames-russia-leipzig-airport-drone-bomb-plot-598907',
       ],
     },
     markets: {
       status: 'green',
-      note: "Back to green (feed: VIX 23.8, gold, Brent and franc all green). Risk-on rebound in Friday's half-day session: S&P 500 +1.6%, Nasdaq +2.3%, best week since April 2025, though the S&P and Nasdaq are heading for their worst November since 2008; Europe +1.1%. Gold bounced to ~$3,670 on a weaker dollar and short covering, not a flight to safety; EUR/CHF ~0.916. The geopolitical component is in oil: Brent ~$91–96 with its first weekly gain of November on Hormuz tanker attacks and Houthi strikes on Saudi Arabia; OPEC+ meets Sunday. Bitcoin ~$59–61k.",
+      note: "Green (feed: VIX 23.8, gold ~$3,640, EUR/CHF 0.916 all green). Brent settled at $95.44 on 27 Nov, up ~7% over five days on Gulf attacks: the geopolitical component, still within green thresholds. OPEC+ meets today; a rollover of current quotas into January is expected, with 2027 baselines the surprise risk. Bitcoin ~$59–60k, ETF outflows near $5.8bn in November.",
       sources: [
-        'https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html',
-        'https://irishtimes.com/business/2026/11/27/european-shares-log-strong-weekly-gains-as-markets-await-spanish-election',
-        'https://kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm',
-        'https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears',
+        'https://energynow.com/2026/11/oil-prices-fall-friday-as-markets-await-opec-decision-brent-posts-first-weekly-gain-in-november-wti-extends-losing-streak/',
+        'https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026',
+        'https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background), leaning toward escalation. CENTCOM disabled the Palau-flagged bulk carrier Pacific Archer as it tried to run the blockade (26 Nov; 6 vessels disabled and 158 redirected so far); Iran vows to break the blockade and keep Hormuz shut while it lasts. Kuwait, 26 Nov: two Italian Rheinmetall technicians killed by debris from intercepted drones that Italy and Kuwait say were Iranian; Iran denies; no US military response. Trump: the war ends 'whenever I want'; Pickaxe Mountain would be hit if strikes resume. JMIC: 17 tankers hit since 1 Nov. Qatari and Pakistani mediation continues. Houthi attacks on Jeddah and Jazan ports after coalition strikes on Hodeidah.",
+      note: "Amber (background), leaning toward escalation. Iran's navy chief claimed on 28 Nov that Iran retook two tankers, hit the USS Abraham Lincoln and charges a $2.5M Hormuz toll; CENTCOM calls this fabricated and says the Lincoln never deployed. Iran says a US drone hit a fishing boat off Sirik on 29 Nov (one missing; Iranian sources only). Blockade: Pacific Archer disabled 26 Nov; Kharg convoy still speculative. Mediation via Qatar and Pakistan has 'slowed' (Iran's envoy). GCC calls the Kuwait deaths a 'dangerous escalation'. Houthi strikes on Riyadh, Ras Tanura and Jazan; Saudi strikes on Sanaa. Israel says it is ready to strike 'at any moment'. NPT bill: no vote.",
       sources: [
-        'https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4644273/us-forces-disable-cargo-vessel-attempting-to-violate-naval-blockade/',
-        'https://www.cnn.com/2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl',
-        'https://www.business-standard.com/world-news/us-could-hit-iran-s-pickaxe-mountain-nuclear-site-if-strikes-resume-trump-126112700363_1.html',
-        'https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate',
+        'https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html',
+        'https://www.aa.com.tr/en/middle-east/iran-says-us-drone-hit-fishing-boat-one-missing/4141756',
+        'https://www.anews.com.tr/world/2026/11/28/iran-us-exchange-messages-through-qatar-pakistan-iranian-envoy',
+        'https://www.al-monitor.com/originals/2026/11/iranian-drone-attack-kuwait-leaves-two-italians-dead',
       ],
     },
   },
   logistics: {
     status: 'amber',
-    note: "Amber. Fuel (official, 27 Nov 09:00): 3% of stations nationally, Grand East 6% (up from 5%); private trackers still rank Territoire de Belfort worst in France (28–39%, different method), so fill up in Switzerland and again west of Besançon. Rhine at Kaub ~2.0–2.4 m. Weather: yellow severe-cold warning today for Doubs, Haut-Rhin, Territoire de Belfort; black-ice risk on the A36 early morning. No motorway blockades; farmer actions target supermarkets. Ferries: Irish Ferries cancelled the 29 Nov 16:30 Dublin–Cherbourg sailing (rebooking offered on 28 Nov or via UK landbridge), so the next Cherbourg–Dublin sailing (~30 Nov) is likely affected (unconfirmed); Hibernia Line's Cork–Boulogne ferry ceased operations on 27 Nov, removing a fallback. Brittany Ferries Cherbourg–Rosslare normal (~5 sailings a week). Donegal: cold, dry weekend, black-ice warnings, no Met Éireann warning.",
+    note: "Amber. Ferries: Irish Ferries' 29 Nov 16:30 Dublin–Cherbourg sailing is cancelled (official page; rebooking on 28 Nov or via UK landbridge); the ~30 Nov Cherbourg–Dublin return is unconfirmed, so check before relying on it. Hibernia Line's Cork–Boulogne service ceased on 27 Nov (confirmed by RTÉ and Irish Times); alternatives are DFDS Rosslare–Dunkirk and Brittany Ferries Rosslare–Cherbourg, which is running normally. Fuel: last official reading 3% nationally and 6% in Grand Est (27 Nov); Territoire de Belfort remains a local hotspot on trackers; fill up in Switzerland. Rhine at Kaub ~1.95 m (27 Nov). No A16/A36 closures or blockades; TotalEnergies wage talks in December to watch. No Donegal warning found.",
     sources: [
-      'https://www.prix-carburants.gouv.fr/disponibilites-carburants',
-      'https://www.lejma.fr/2026/11/27/grand-froid-19-departements-en-vigilance-jaune-lalerte-setendra-a-lest-samedi/',
-      'https://www.irishferries.com/ie-en/sailing-updates/ireland-france',
-      'https://afloat.ie/port-news/ferry-news/item/73934-jobs-at-risk-as-hibernia-line-ferry-service-to-france-ceases-operations',
+      'https://www.irishferries.com/uk-en/sailing-updates/ireland-france/',
+      'https://www.rte.ie/news/regional/2026/1126/1600767-cork-france-ferry/',
+      'https://www.irishtimes.com/ireland/2026/11/26/port-of-cork-to-boulogne-sur-mer-ferry-company-to-cease-operations/',
+      'https://www.hochwasser.rlp.de/flussgebiet/mittelrhein/kaub',
     ],
   },
 };
