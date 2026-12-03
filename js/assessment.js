@@ -2,96 +2,96 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-02: daily check, compiled from dated news search results. Source
+// 2026-12-03: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-02',
-  issuedAt: '2026-12-02T06:00:06Z',
+  date: '2026-12-03',
+  issuedAt: '2026-12-03T05:58:56Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber, mid-band; not red. On 1 Dec, just after a US delegation left Kyiv, Russia struck Ukraine with ~4 ballistic and 36 cruise missiles and ~100 drones (5–6 killed, 60 injured in Kyiv; a Dnipro bridge at Cherkasy hit; shrapnel lightly damaged the UK ambassador's residence and the UK summoned a Russian diplomat). It was large but not the warned 41-ballistic profile, so that warning may still play out. Poland scrambled jets and briefly closed Lublin and Rzeszów airports; nothing crossed into Poland, Romania or Moldova. NATO foreign ministers meet in Brussels today; the US says Poland's missile-shootdown idea needs all 32 allies and is under discussion. Ukraine struck an Iskander component plant near St Petersburg (single source) and Zelensky ordered wider long-range strikes. No Oreshnik use; no new Black Sea ship strikes since mid-November.",
+      note: "Amber, mid-band; not red. NATO foreign ministers (2 Dec) reached no consensus on Poland's proposal to shoot down Russian missiles over Ukraine (Lithuania, Canada, Iceland open; others cite legal and escalation concerns); a draft joint statement on Russian hybrid attacks was not issued; Rubio warned the war is 'metastasizing' with growing spillover risk. Russian strikes on 2 Dec killed 14 in Kyiv and Kharkiv; a drone broke windows at the German embassy in Kyiv (after the UK residence was hit on 1 Dec). The warned 41-ballistic mass strike has still not come. No incursions into Poland, Romania, Moldova, the Baltics or Finland on 1–3 Dec; Polish MiG-29s intercepted a transponder-off Russian Il-20 over the Baltic (single source). Russia claims it hit ships near Odesa (unconfirmed). No Oreshnik use.",
       sources: [
-        'https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy',
-        'https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419',
-        'https://www.rferl.org/a/us-official-washington-poland-proposal-down-russian-missiles-ukraine/33909353.html',
-        'https://www.kyivpost.com/post/91793',
+        'https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine',
+        'https://piqmarkets.com/story/nato-allies-fail-to-agree-on-stronger-response-to-russia',
+        'https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats',
+        'https://www.kmbc.com/article/russian-attacks-kyiv-kharkiv-deadly-ukraine-says/74589635',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, close to amber. Rutte (1 Dec) called reports of a Russian nuclear-armed satellite 'deeply alarming'; no US statement, launch preparations or NOTAMs found. No Grom exercise, strategic launch, bomber or submarine activity, or deployment change. North Korea: cluster-warhead cruise-missile test reported; no ICBM or nuclear test.",
+      note: "Green, close to amber. No launch, preparations or NOTAMs for the reported nuclear-armed satellite as of 3 Dec; no new US statement. No Grom exercise, strategic launch, bomber or submarine activity or deployment change. North Korea: new large construction at Yongbyon (NK Pro).",
       sources: [
-        'https://tafs.uz/en/2026/12/01/rutte-called-reports-of-a-russian-nuclear-satellite-a-cause-for-deep-concern',
-        'https://www.tomshardware.com/tech-industry/space/russia-readying-nuclear-armed-satellite-that-could-destroy-every-low-earth-orbit-satellite-report-claims-kremlin-blasts-sputnik-s-claims-as-unfounded-allegations-and-propaganda',
+        'https://www.themoscowtimes.com/2026/11/23/kremlin-dismisses-reports-about-alleged-nuclear-armed-satellite-launch-a94349',
+        'https://russianforces.org/blog/rocket_forces/',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green, no change. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states. Switzerland's OSCE security operation (up to 2,000 troops, counter-drone and NBC units, Lugano airspace restricted) is event security. Ireland hosts a routine EU crisis-centre directors' meeting on 4 Dec.",
+      note: "Green, no change. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states. Lugano OSCE security (up to 2,000 troops, airspace restriction to 5 Dec) is event security.",
       sources: [
-        'https://www.admin.ch/de/newnsb/SLfi0iF0vhyH',
-        'https://irish-presidency.consilium.europa.eu/en/events/meeting-of-the-network-of-the-directors-general-of-the-european-crisis-centres/',
+        'https://www.tio.ch/ticino/cronaca/1966425/via-lugano-osce-sicurezza-dispositivo',
+        'https://www.babs.admin.ch/en',
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green, borderline (friction accumulating). Russia expelled Denmark's military attaché on 1 Dec in retaliation (tit-for-tat; embassies stay open). Lavrov will skip the OSCE ministerial in Lugano (3–4 Dec; Grushko leads); Rubio likely absent. Channels open: Kushner told the Senate of 'very, very positive progress' and is working on a Europe–Russia dialogue; the Kremlin welcomed Meloni's offer to talk; Lavrov wants Europeans to state positions first. Prisoner swap 'closer' but not yet done. No embassy closures, drawdowns or 'leave now' advice involving Russia, NATO or China.",
+      note: "Green, borderline (friction accumulating). Zakharova (2 Dec) urged foreign governments to evacuate diplomats from Kyiv, saying their safety 'can no longer be guaranteed' after the UK and German embassy incidents: Russian messaging (similar warnings in May and October), not a Western drawdown; no embassies have left. Russia's expulsion of Denmark's attaché (1 Dec) is tit-for-tat; Denmark keeps channels open. OSCE Lugano opens today with Grushko for Russia; Lavrov and Cassis spoke by phone on 2 Dec; Rubio reportedly absent. Kushner and Witkoff briefed the Senate; Peskov says no European negotiator named. Prisoner swap expected before Christmas (Medinsky offers 1,175 each). No new advisories, closures or ordered departures.",
       sources: [
-        'https://www.usnews.com/news/world/articles/2026-12-01/russia-expels-denmarks-military-attache-in-retaliatory-move',
-        'https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks',
-        'https://tass.com/politics/2227731',
-        'https://breakingthenews.net/Article/Lavrov-unlikely-to-attend-OSCE-meeting-in-Lugano/67515795',
+        'https://www.kyivpost.com/analysis/91909',
+        'https://www.dagens.com/war/russia-tells-diplomats-to-leave-kyiv-drone-debris-lands-near-german-embassy',
+        'https://www.anews.com.tr/world/2026/12/02/russian-swiss-foreign-ministers-discuss-osce-meeting-in-lugano',
+        'https://en.h.ua/2026/12/02/russia-ready-1175-prisoner-exchange-ukraine-117-selected',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, holding. No new nuclear statements from Putin, Medvedev, Peskov, Lavrov, Ryabkov or Zakharova on 30 Nov–2 Dec; Lavrov warned an official NATO presence in Ukraine would 'significantly increase the risk of a direct conflict' (conventional). Rutte to Moscow: 'we are more powerful than you'. Medvedev's 23 Nov 'preventive strike' article and Kim's 26 Nov call remain the high points. No ultimatums.",
+      note: "Amber, sharper. Medvedev (2 Dec, to RIA) said a Russian first strike on the UK, France and Germany would draw no US retaliation and 'nothing would remain' of Europe, reacting to an unverified leaked 'Macron call transcript'; secondary sources only. Lavrov (1 Dec): Europe is 'openly planning' war with Russia within 3–5 years and such a war 'would be short'. Zakharova warned Western politicians to 'understand the consequences'. Per the framework these are secondary officials without ultimatums (amber); red would need a Putin, Peskov or Ryabkov echo, an ultimatum or a readiness announcement. Kim visited Beijing; Seoul says China does not recognise North Korea as nuclear.",
       sources: [
-        'https://www.unian.info/en/world/russia-is-ready-for-talks-with-europe-on-ukraine-lavrov-outl-4673',
-        'https://en.lb.ua/news/2026/12/01/52334_russia_desperate_rutte_moscows.html',
+        'https://tafs.uz/en/2026/12/03/medvedev-says-there-will-be-no-retaliatory-strike-against-russia-after-a-nuclear-strike-on-europe',
+        'https://unn.ua/en/news/you-think-thousands-of-years-of-radiationmedvedev-threatened-nuclear-strikes-on-three-european-countries',
+        'https://thedefensepost.com/2026/12/01/lavrov-european-envoys/',
+        'https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/china-north-korea-nuclear-weapons-state/',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber, upward pressure. Estonia closed all road crossings with Russia from 30 Nov for at least six months after a foiled GRU-linked arson plot against a drone factory; Moscow calls it a stunt. A senior NATO official says Russia has decided to escalate its hybrid campaign (single source), on the agenda at today's NATO meeting. Older RAF Lakenheath drone incursion (13 Nov) now confirmed by the UK MoD. No new airport drone closures, cable damage or grid incidents on 30 Nov–2 Dec.",
+      note: "Amber, upward pressure. Estonia's road border with Russia closed since 1 Dec (rail open); Russia summoned Estonian diplomats and warned of 'violent escalation'; Latvia tightening controls, Norway not closing. Unnamed NATO official: Russia has decided to intensify hybrid war (single source). Hoax bomb threat at a Belfast school 2 Dec (single source); CERT-EU November brief reports destructive attacks on supermarket refrigeration and Russia-linked interference in France. No new cable, grid or airport-drone incidents.",
       sources: [
-        'https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia',
-        'https://www.upi.com/Top_News/World-News/2026/12/01/estonia-closes-road-border-crossings-Russia/3421796111869/',
-        'https://www.newsminimalist.com/articles/russia-escalates-hybrid-war-against-nato-official-says-3bf74c21',
-        'https://www.militarytimes.com/news/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/',
+        'https://www.washingtonpost.com/world/2026/12/01/estonia-russia-border-close-sabotage-arson-intelligence/3432536c-ed44-11f1-9a60-dca748881cec_story.html',
+        'https://ukranews.com/en/news/1191259-russian-leadership-decides-to-intensify-hybrid-war-against-nato-media',
+        'https://cert.europa.eu/publications/threat-intelligence/cb26-12',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green (feed: VIX 19.3, lowest close since 12 Nov; gold, Brent, franc green). US stocks rose again on 1 Dec (S&P +0.8%). The geopolitical component is oil: Brent February jumped ~5% to ~$94.8 on 1 Dec on IRGC tanker-mine claims and Trump saying the US is 'not looking for an agreement' with Iran. Gold ~$3,600–3,680; EUR/CHF ~0.919; TTF ~€83–86/MWh with EU storage at 65% versus an 84% norm. Eurozone inflation eased to 3.7%. Would turn amber if Brent tops $100 or the VIX returns above 22.",
+      note: "Green (feed: VIX 18.4; gold, Brent, franc green). 2 Dec: Dow +0.6% (seventh straight gain), S&P flat, Nasdaq −0.5%; Europe +1.1% led by defence stocks (rotation, not panic). Brent settled $95.33 on IRGC mine claims (geopolitical premium, grinding higher); gold ~$3,650–3,690, dollar at a 20-month high; EUR/CHF 0.922. Fed hike ~95% priced for 8–9 Dec; jobs report Friday. EU gas storage ~75%, lowest seasonally since 2011. Would turn amber on Brent above $100 or VIX above 22.",
       sources: [
-        'https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-1-2026',
-        'https://www.rigzone.com/news/wire/oil_surges_as_middle_east_risks_intensify-01-dec-2026-185213-article/',
-        'https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap',
-        'https://www.tradingpedia.com/2026/12/01/eu-gas-slips-as-supply-eases-cold-spell-risks/',
+        'https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html',
+        'https://uk.marketscreener.com/news/european-shares-end-at-two-week-high-on-defence-boost-ce7851dcde8ef521',
+        'https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background). Hormuz: UKMTO reports a tanker hit by a projectile north of Khasab and a tug near Dibba (30 Nov); the IRGC claims three tankers hit mines (unverified); CENTCOM struck a mine-laying sea drone. Chabahar blast was a Jaish al-Adl roadside bomb per police; Jask unexplained. Trump told Israel to hold off until a new Israeli government forms and will decide next steps in the new year; he says the US is 'not looking for an agreement'. Qatar and Pakistan still passing messages. Kharg convoy not sailed. Houthi claims on Jeddah port and Saudi gas plants unconfirmed (Saudi Arabia reports intercepts). NPT bill: no vote.",
+      note: "Amber (background). NYT (2 Dec): US–Iran fighting around Hormuz at its most intense since summer, with US airstrikes about every other day, 8 US drones lost in November and ~12 Iranian drones intercepted daily (single chain). UKMTO verified an LNG carrier hit by a projectile on 2 Dec (crew safe); IRGC mine claims disputed. Trump: blockade stays indefinitely; renewed major operations possible after the new year. Kharg convoy not sailed; Iran's oil revenue heading to zero by mid-December. Houthi missile debris hit a Riyadh office tower on 3 Dec (4 hurt). Correction: NPT-bill and Kharg-convoy items are stale.",
       sources: [
-        'https://straits.live/briefs/2026-12-01',
-        'https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government',
-        'https://english.news.cn/20261201/eeee3e733cb04331a1732cec044e93b0/c.html',
-        'https://houseofsaud.com/houthi-claims-jeddah-port-gas-plants/',
+        'https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/',
+        'https://english.alarabiya.net/News/middle-east/2026/12/02/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says',
+        'https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-2-2026',
+        'https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower',
       ],
     },
   },
   logistics: {
     status: 'amber',
-    note: "Amber. French port tug strike began today (2 Dec), renewable, possibly to 13 Dec: ~90% of Le Havre tug crews and all Marseille-Fos tugs out; it could delay tanker berthing at refineries and fuel depots (prefects can requisition tugs); an MSC cruise call at Cherbourg was cancelled; ro-pax ferries usually berth without tugs (not confirmed). Fuel: Grand Est 9% of stations in difficulty (1 Dec, official); watch for depot effects from 3–4 Dec; fill up in Switzerland. The 1 Dec general strike was weak with no transport impact. Irish Ferries: the 30 Nov Cherbourg–Dublin sailing did not run; whether the delayed 1 Dec sailing ran is unconfirmed; check live. Brittany Ferries normal. Rhine at Kaub ~1.2–1.5 m, navigable. No A16/A36 closures or current snow warnings found. Met Éireann: unsettled week ahead, no Donegal warning yet.",
+    note: "Amber, holding. French tug strike: 72-hour renewable strike from 2 Dec 09:00 to 5 Dec 09:00 at all ports, threatened to 13 Dec; Fos tugs all out, Le Havre affected, Saint-Nazaire not assisting oil and gas tankers; no fuel outages attributed yet. Cherbourg: cruise call cancelled, but Irish Ferries Cherbourg–Dublin is running (1 Dec ran 1.5 h late; 3 Dec 19:30 delayed up to 30 min). Brittany Ferries normal. Fuel improving nationally (8% of stations with at least one fuel out on 1 Dec; ~4% 'difficulties' on 2 Dec, single source); no new Grand Est figure; fill up in Switzerland. Rhine no longer a constraint. No A16/A36 closures. Met Éireann: fog warnings for the midlands and west (Donegal apparently not included), small-craft warning 4 Dec.",
     sources: [
-      'https://www.meretmarine.com/fr/vie-portuaire/les-syndicats-du-remorquage-lancent-une-greve-illimitee-au-port-du-havre',
-      'https://www.titrespresse.com/31321882603/cherbourg-msc-preziosa',
-      'https://www.prix-carburants.gouv.fr/disponibilites-carburants',
+      'https://www.porttechnology.org/news/ports-and-terminals/french-tug-crews-strike-eu-flag/',
+      'https://cherbourgescale.fr/2026/12/le-msc-preziosa-annule-une-nouvelle-escale-a-cherbourg.html',
       'https://www.irishferries.com/ie-en/sailing-updates/ireland-france/',
+      'https://essenceradar.fr/',
     ],
   },
 };
