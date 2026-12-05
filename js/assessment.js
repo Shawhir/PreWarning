@@ -2,96 +2,95 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-04: daily check, compiled from dated news search results. Source
+// 2026-12-05: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-04',
-  issuedAt: '2026-12-04T05:58:10Z',
+  date: '2026-12-05',
+  issuedAt: '2026-12-05T05:58:12Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber, mid-band, unchanged. Russia hit Kyiv in daylight on 1, 2 and 3 Dec, among the most intense daytime attacks since 2022. Drone fragments damaged the UK ambassador's residence on 1 Dec. On 2 Dec a drone came down outside the German embassy, damaging the facade, and 21–25 people were killed across Ukraine. On 3 Dec a Kyiv shopping centre was hit and 4 were killed. Russia claims it struck two cargo ships off Odesa overnight into 3 Dec (unverified). Ukraine hit the Taneco refinery at Nizhnekamsk. No new missiles or drones crossed into NATO territory on 2–4 Dec; the last confirmed incident was the Kh-101s in Poland on 20 Nov. NATO ministers on 2 Dec reached no consensus on Poland's shoot-down idea and approved only an AWACS deployment. Peskov (3 Dec) called the idea 'highly confrontational' and promised a 'symmetrical' response. No Article 4. No Oreshnik use. The Estonia border is shut but quiet. Correction: no source found for a warned '41-ballistic' mass strike; the 1 Dec attack was 4 ballistic plus 36 cruise missiles.",
+      note: "Amber, mid-band, unchanged. Strikes on Kyiv continue. On the evening of 4 Dec ballistic missiles killed 2 and injured about 12, and drones damaged the Suspilne office. Early on 5 Dec about five ballistic missiles injured 5; overnight 71 drones hit 12 locations. No new embassy damage since 2 Dec. No missiles or drones crossed into NATO territory on 3–5 Dec. NATO has no consensus on Poland's shoot-down proposal, and Peskov threatened 'symmetrical actions'. Russia claims two cargo ships hit off Odesa on 3 Dec; nothing in Romanian or Bulgarian waters. Estonia's road crossings remain shut with no incidents. No Oreshnik use, Article 4 request or Kaliningrad military moves found. Taiwan activity is elevated but routine (23 sorties and 9 ships on 5 Dec). Unconfirmed: Tu-160M Kh-101 strike on 5 Dec (single source).",
       sources: [
-        'https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/',
-        'https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/',
-        'https://en.interfax.com.ua/news/general/1246942.html',
-        'https://www.nbcnews.com/world/europe/poland-urges-nato-destroy-russian-missiles-drones-land-europe-rcna612328',
-        'https://view.asiae.co.kr/en/article/2026120320092903940',
+        'https://en.lb.ua/news/2026/12/04/52914_russians_strike_kyiv_ballistic.html',
+        'https://en.interfax.com.ua/news/general/1247046.html',
+        'https://en.h.ua/2026/12/05/russia-attacks-kyiv-ballistic-missiles-drones-december-5',
+        'https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, close to amber, unchanged. The reported nuclear-armed satellite ('Sputnik-S') shows no NOTAM, no visible launch preparation and no US or NATO confirmation. Ryabkov reportedly called it fake (single source). No Grom exercise, no ICBM or SLBM launches, no unusual bomber or submarine activity, and no change in Belarus. UK, French and US posture unchanged.",
+      note: "Green, close to amber, unchanged. An explosion at a non-nuclear munitions site of VNIIEF in Sarov (the warhead design centre) killed 5 on 3/4 Dec. Officials report no radiation and the IAEA has asked for details; this is not a posture change. A Soyuz-2.1b launched from Plesetsk on 3 Dec, reported as Rassvet broadband satellites; there is no link to the alleged nuclear-armed 'Sputnik-S'. Still no NOTAM or launch preparations for that satellite, but Russia has stopped registering military launches with the UN. No strategic exercise, ICBM or SLBM launches, or readiness statements. A France–Denmark deterrence coordination report (4 Dec) is single-source.",
       sources: [
-        'https://en.interfax.com.ua/news/general/1240696.html',
-        'https://www.themoscowtimes.com/2026/11/23/kremlin-dismisses-reports-about-alleged-nuclear-armed-satellite-launch-a94349',
-        'https://english.aawsat.com/world/5344590-nato-vows-space-defense-after-russia-nuclear-satellite-report',
+        'https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449',
+        'https://russianspaceweb.com/spacecraft-military-soyuz-2-1b-2026-1203.html',
+        'https://tass.com/science/2228665',
+        'https://www.janes.com/defence-intelligence-insights/defence-news/air/germany-taking-very-seriously-reports-of-russian-plans-for-nuclear-armed-satellite',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states on 2–4 Dec. Estonia's border closure is a security measure, not an emergency declaration.",
+      note: "Green. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states on 3–5 Dec.",
       sources: [
         'https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia',
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green, borderline; friction is still accumulating but no Western drawdown. No Western embassy has left Kyiv after Zakharova's call. Germany's ambassador says the mission stays, and Berlin summoned Russia's envoy over the 2 Dec embassy damage. Russia summoned the UK and French ambassadors over the 'Macron–Burnham transcript', which London calls fake. OSCE Lugano (3–4 Dec): Lavrov and Rubio both absent; Grushko said Europe is 'demonizing Russia'; no walkout; the 2027 chair is unresolved. Kosovo expelled a Russian liaison employee (2 Dec). The Danish attaché expulsion (1 Dec) stands. Prisoner swap not done (Medinsky offered 1,175 for 1,175). US and E3 security advisers meet Rubio on 4 Dec on peace concepts. No new 'leave now' advice; the Irish DFA hashes are unchanged.",
+      note: "Green, borderline and leaning amber. Lavrov (4 Dec) ruled out talks with Macron and Burnham, and Peskov calls European involvement in peace talks 'very, very problematic'. Russia summoned the UK and French ambassadors (3–4 Dec); France reportedly summoned Russia's chargé (single source). The OSCE ministerial closed on 4 Dec without a 2027 chair, a first; talks move to Vienna. Still absent: no Western embassy drawdown in Kyiv (UK and Germany say they stay) and no 'leave' advisories; Irish DFA advice is unchanged. The US track continues: Witkoff and Kushner met the UK, French and German national security advisers on 3 Dec ('constructive'), and the advisers met Rubio on 4 Dec (no outcome reported). No Putin–Trump call and no prisoner swap.",
       sources: [
-        'https://hromadske.ua/en/war/275426-german-ambassador-says-russia-will-not-drive-diplomats-out-of-kyiv',
-        'https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine',
-        'https://tass.com/politics/2229129',
-        'https://www.intellinews.com/russia-summons-uk-french-envoys-over-macron-burnham-transcript-london-calls-fake-490874/',
+        'https://www.swissinfo.ch/eng/foreign-affairs/osce-ministerial-council-concludes-without-appointing-a-chair-for-2027/92488165',
+        'https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine',
+        'https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea',
+        'https://www.pravda.com.ua/eng/news/2026/12/03/8065909/',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, sharper. Peskov did not distance Moscow from Medvedev. On 3 Dec he said the Kremlin has 'absolutely no doubt' the Macron–Burnham transcript is genuine and that the leaders were 'in essence planning a nuclear war against Russia'. Meduza traces the transcript to Kremlin-linked consultants. Medvedev's first-strike remark was conditional on the transcript being real. Still not red: no ultimatum, no formal readiness statement, and Putin has said nothing nuclear. Kim–Xi visit (1–3 Dec) with no nuclear mention. China says its nuclear position is 'unchanged'.",
+      note: "Amber, sharper, close to red. The fake Macron–Burnham transcript, which alleges a Kaliningrad blockade, has become an official Russian war scare. Peskov (3–4 Dec): no doubt it is genuine, they were 'planning a nuclear war', and such a plan could lead to 'catastrophe'. Lavrov (4 Dec): 'every reason to believe' it is authentic. The Defence Ministry says it would use 'all available forces and means' against any blockade. Medvedev's conditional first-strike remark stands, and state TV is threatening nuclear annihilation. Not red: no ultimatum or deadline, no formal readiness statement, and nothing from Putin. Macron and Burnham jointly called it a 'new low'; the US NATO ambassador called it 'absolute nonsense'. Watch for Putin endorsing the claim, any blockade-related deadline, or military moves around Kaliningrad.",
       sources: [
-        'https://georgiatoday.ge/kremlin-accuses-macron-and-burnham-of-planning-nuclear-war-with-russia-citing-unverified-transcript/',
-        'https://www.intellinews.com/russia-summons-uk-french-envoys-over-macron-burnham-transcript-london-calls-fake-490874/',
-        'https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks',
-        'https://www.dagens.com/war/medvedev-threatens-nuclear-first-strike-on-uk-france-germany-over-fake-leak',
+        'https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know',
+        'https://english.news.cn/20261203/b0e0133843674fbdb3a97cedcd3e74ba/c.html',
+        'https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/',
+        'https://meduza.io/en/news/2026/12/04/france-and-britain-say-russia-s-fake-transcript-of-a-call-between-macron-and-burnham-marks-a-new-low-for-the-kremlin',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber, pressure continuing. Estonia closed its Russian border for at least six months over a GRU-linked arson plot and urged others to follow (2 Dec). The Lugano OSCE meeting passed without a security incident; about 300 protesters and some vandalism were reported (single source). No new sabotage, cable damage, airport drones or grid incidents in the EU on 2–4 Dec; the latest airport drone stoppage was Cologne-Bonn, around 28 Nov. Bild reports German intelligence links Starlink sabotage in Poland, Bulgaria and Lithuania to Russia (unverified). Correction: the 'verge of open war' warning to Estonia dates from 23 Nov.",
+      note: "Amber, unchanged. The transcript operation is counted under rhetoric, not here. Estonia's road border is shut and the Narva rail crossing is the next step it has named. Cyber items (single source): a European Commission IT outage on 3 Dec, and a cyberattack with data leak at BRED Banque Populaire on 1 Dec. NATO's Cyber Coalition exercise ended in Tallinn on 4 Dec. No new drones at airports or bases, cable or pipeline damage, GPS jamming or bomb-hoax waves found for 3–5 Dec.",
       sources: [
-        'https://www.euronews.com/2026/12/02/russia-is-attacking-europe-estonian-foreign-minister-calls-for-wider-border-closures',
-        'https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/',
-        'https://www.tio.ch/ticino/attualita/1966797/osce-no-circa-300-persone-in-marcia-e-diversi-vandalismi',
+        'https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia',
+        'https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green. Feed (4 Dec 04:21 UTC): VIX 18.46, gold 3713.5, Brent (February contract) 89.45, EUR/CHF 0.9187. Brent is easing on US inventory builds. Gold's +2% on 3 Dec came from a crypto sell-off over cryptography warnings (Bitcoin −11%), not from geopolitics. TTF gas about €84. Stocks flat. US jobs report today, Fed 9 Dec, SNB 10 Dec.",
+      note: "Green, on watch. Feed (4 Dec 22:31 UTC): VIX 21.67, gold 3820, Brent 91.44, EUR/CHF 0.9223. Friday's sell-off came from macro data and AI stocks, not geopolitics. November payrolls fell by 6,000 against a consensus gain of about 90k. The S&P fell 1.5% and the Nasdaq 2.4% after a report that OpenAI is missing its revenue targets. Bitcoin fell to about $46k. Gold rose after the jobs data. The franc weakened, so there is no geopolitical safe-haven bid. Europe was flat. TTF gas about €78. Fed 9 Dec, SNB 10 Dec.",
       sources: [
-        'https://www.cboe.com/tradable-products/vix/',
-        'https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html',
-        'https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-03',
+        'https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts',
+        'https://aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472',
+        'https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background only). Fighting in the Strait of Hormuz is the most intense since the summer. The US strikes Iranian coastal missile and air-defence sites almost daily. At least 15 commercial ships have been hit in two weeks. The IRGC claims four tankers hit mines (unverified). Trump says no deal is needed, and diplomacy is 'virtually nonexistent'. Israel is pressing for renewed major strikes. A Houthi missile's debris hit central Riyadh on 3 Dec, wounding four. Iran has made no NPT withdrawal notice. No nuclear tests. Kim visited Xi.",
+      note: "Amber (background only). Fighting in the Strait of Hormuz remains the most intense since the summer, with at least 15 merchant ships hit since mid-November and the US blockade turning back 163 vessels. Iran says Hormuz stays closed until its seven conditions are met; Pezeshkian says Iran is ready for talks. Trump (4 Dec) said renewed Israeli strikes 'would certainly make sense' once Israel forms a government. Houthi–Saudi exchanges continue after missile debris hit central Riyadh on 3 Dec. No NPT notice, nuclear tests or North Korean launches.",
       sources: [
-        'https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/',
-        'https://washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through',
+        'https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/',
+        'https://political.org/2026/12/04/iran-says-hormuz-reopening-terms-are-non-negotiable-as-trump-says-new-israeli-strikes-would-make-sense/',
         'https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war',
       ],
     },
   },
   logistics: {
     status: 'amber',
-    note: "Amber, unchanged. French tug strike: large-ship traffic is blocked at Le Havre, Fos, Dunkirk and Saint-Nazaire; Bordeaux joins from 4 Dec; the Fos oil depot was blockaded and then cleared by police. Fos continues on 5 Dec, and assemblies on 4–5 Dec decide on a national extension. Cherbourg is not affected so far. Grand Est fuel: 6% of stations had problems on 3 Dec (official figure), down from 7%. Correction: the cause is low Rhine barge levels, not the tug strike. Irish Ferries Cherbourg–Dublin is running with only short delays; Brittany Ferries Rosslare–Cherbourg is running. No Météo-France alerts for Doubs, Jura, Belfort or Haut-Rhin, and no A16/A36 closures. Correction: the 4 Dec Donegal small-craft warning could not be confirmed; settled weather is expected 7–13 Dec.",
+    note: "Amber, unchanged. The French tug strike is renewed: Le Havre for 72h from 4 Dec (to about 7 Dec), Fos continues on 5 Dec, and Bordeaux has joined. The Fos oil depot was blockaded again on 4 Dec and cleared by police; this affects the south, not the A36 corridor. Cherbourg lost a cruise call, but no ferry has been cancelled. Grand Est fuel: 5% of stations had problems on 4 Dec (official figure), still improving. Irish Ferries Cherbourg–Dublin and Brittany Ferries Cherbourg–Rosslare are running, with weather delays only. Weekend: freezing fog and lows around 0°C in the east, so expect black ice on the A36; no official weather warnings found. No A16/A36 closures. Farmers' road blockades are in the south-west only. No Donegal warnings found.",
     sources: [
-      'https://lemarin.ouest-france.fr/shipping/au-deuxieme-jour-de-la-greve-du-remorquage-les-ports-au-ralenti-et-bordeaux-entre-dans-le-mouvement-pas-de-deblocage-en-vue-bb8ce19a-ef35-11f1-a017-cdc15e202018',
+      'https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/fos-sur-mer/bateaux-et-camions-coinces-greve-reconduite-le-depot-petrolier-de-fos-sur-mer-totalement-paralyse-par-la-greve-des-marins-du-remorquage-3460214.html',
+      'https://www.hgvireland.com/french-tugboat-strike-puts-irish-hauliers-on-alert-for-ferry-delays/',
       'https://www.prix-carburants.gouv.fr/disponibilites-carburants',
-      'https://www.irishferries.com/uk-en/sailing-updates/ireland-france/',
-      'https://www.met.ie/warnings/today/donegal',
+      'https://www.irishferries.com/ie-en/sailing-updates/ireland-france/',
     ],
   },
 };
