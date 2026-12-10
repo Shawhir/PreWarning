@@ -2,94 +2,95 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-09: daily check, compiled from dated news search results. Source
+// 2026-12-10: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-09',
-  issuedAt: '2026-12-09T05:58:34Z',
+  date: '2026-12-10',
+  issuedAt: '2026-12-10T05:59:27Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber, mid-band, unchanged. Russia struck Ukraine's grid with drones only on 8 Dec: 129 drones, energy sites hit in 11 regions, 1–4 killed. No large combined missile strike since 4–5 Dec, but a pre-Christmas blackout strike remains a near-term risk. Ukraine hit a Rosneft depot in Krasnodar (single source). Russia claims a cargo ship hit at Yuzhny port on 8 Dec (single source). No incursions into NATO airspace, no Article 4 request, and no Russian moves around Kaliningrad. Lithuania drafted (not signed) an order limiting Russian transit to Kaliningrad to two routes within 24h; no Russian reaction yet. Estonia deported the first Russian since closing the border. Taiwan routine.",
+      note: "Unchanged amber (mid-band). Overnight 8-9 Dec a medium combined strike on Ukraine (Iskander-M, S-400, Zircon plus 76 Shaheds, about 7-10 injured). Moldova reported a drone incursion on 9 Dec (single source). No moves around Kaliningrad; Poland intercepted an Il-20. North Korea fired SRBMs on 9 Dec. Middle East: Houthis hit Riyadh's Kingdom Tower (13 injured); Israel's Knesset confidence vote today. No direct NATO-Russia combat, no Article 4/5.",
       sources: [
-        'https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html',
-        'https://kyivpost.com/post/92394',
-        'https://brusselssignal.eu/2026/12/lithuania-moves-to-confine-russian-transit-to-kaliningrad-to-fixed-routes/',
-        'https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472',
+        'https://www.pravda.com.ua/eng/news/2026/12/09/8066812/',
+        'https://www.kyivpost.com/post/92441',
+        'https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december',
+        'https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, close to amber, unchanged. No 'Sputnik-S' launch indicators. No strategic exercise, ICBM or SLBM launches, or bomber or submarine surge. No new deployments to Kaliningrad or Belarus, and no formal readiness statement. Shoigu and Wang Yi held strategic security talks in Beijing on 8 Dec: 'new common understandings' on strategic stability, with no nuclear announcement. No UK, French or US posture change.",
+      note: "Green, near amber. Sarmat test NOTAM covers 8-10 Dec; no launch confirmed. No Sputnik-S indicators, no unusual strategic bomber or SSBN reports, no readiness announcements. Lithuania's Kaliningrad transit order is still an unsigned draft with no Russian military reaction.",
       sources: [
-        'https://www.fmprc.gov.cn/eng/wjbzhd/202612/t20261209_12075691.html',
-        'https://www.themoscowtimes.com/2026/11/23/kremlin-dismisses-reports-about-alleged-nuclear-armed-satellite-launch-a94349',
+        'https://militarnyi.com/en/news/russia-tests-sarmat-missile/',
+        'https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-moscow-s-claims-of-a-european-blockade-stir-unease-but-little-a812477',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green. No civil-defence alerts, shelter orders, leadership relocations or emergency powers in Switzerland, Ireland or NATO states on 7–9 Dec.",
+      note: "Green. No civil-defence alerts, shelter openings, leadership relocations or government continuity moves reported in Russia, NATO states, Switzerland or Ireland. Putin's Direct Line runs today 09:00 UTC as scheduled (a normal public appearance).",
       sources: [
-        'https://www.rte.ie/news/ireland/2026/1208/1602094-ireland-ukraine/',
+        'https://www.france24.com/en/live-news/20261210-putin-stages-marathon-year-end-news-conference-as-war-drags-on',
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green, borderline and leaning amber. Russia now openly ties any settlement to US and allied forces leaving Central and Eastern Europe (Zhdanova at the Vienna talks, 6 Dec). Rutte (7 Dec): 'not under consideration, not at all'. Peskov (8 Dec): the refusal 'significantly complicates' a settlement and Russia will pursue its goals militarily, though it is 'premature' to call talks broken; no round is planned before New Year. Held at green because these are words, not actions: no drawdowns, expulsions beyond the Danish attaché, or 'leave' advisories, and channels stay open. The prisoner swap (1,000+) is being worked out with Ushakov, with the aim of finishing before Christmas. Putin skips the G20 (Lavrov goes). Trump (7 Dec) threatened to pull US troops from Europe over a domestic funding fight; the deadline is 11 Dec.",
+      note: "Green, leaning amber. Channels stay open: Peskov confirmed the Ushakov-Witkoff/Kushner call (8 Dec), and a 1,200-1,300 each-way prisoner swap is planned before Christmas. No embassy drawdowns or expulsions. US funding deadline midnight 11 Dec (House passed a CR 344-74, Senate failed 45-50); Hegseth has a draft memo on halting Ukraine support and redeploying EUCOM troops in a shutdown. EU 22nd package not yet adopted (14 Dec).",
       sources: [
-        'https://en.apa.az/cis-countries/kremlin-natos-refusal-to-withdraw-troops-from-eastern-member-states-complicates-peace-prospects-in-ukraine-540919',
-        'https://en.h.ua/2026/12/07/nato-rejects-russian-troop-withdrawal-demand',
+        'https://sputnikglobe.com/20261209/kremlin-confirms-phone-talks-between-us-envoys-witkoff-kushner-with-kremlin-aide-ushakov-1125209237.html',
         'https://meduza.io/en/news/2026/12/08/trump-envoy-jared-kushner-says-big-russia-ukraine-prisoner-swap-is-planned-before-christmas',
-        'https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445',
+        'https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/',
+        'https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, high. On 8 Dec the State Duma unanimously adopted an appeal to European parliaments over the fake Macron–Burnham transcript. It warns that any threat to Russia's territory would meet its 'whole arsenal of forces and means', with 'nuclear catastrophe' wording. This is parliamentary signalling, not a head-of-state ultimatum or readiness statement. No new nuclear statements from Putin, Lavrov, Peskov or Medvedev on 7–8 Dec. A senator says the UK missile pledge costs London a seat at the table; no formal Kremlin response yet. Putin's Direct Line is Thu 10 Dec at 09:00 UTC and he is expected to address the transcript; that is the key watch point. A red trigger would be an ultimatum, a deadline or a readiness announcement.",
+      note: "Amber (high), not red: no ultimatum with a deadline, no readiness announcement, no sudden silence. Duma's unanimous 8 Dec appeal to European parliaments over the fake Macron-Burnham transcript warns of the 'full arsenal of forces and means' (two sources plus TASS). Burnham condemned the 'propaganda machine' on 9 Dec. Peskov on 9 Dec was dismissive and mild. Shoigu in Beijing raised Japan's nuclear moves. IRGC says it will control Hormuz 'forever'. Watch Putin's Direct Line today.",
       sources: [
-        'http://duma.gov.ru/en/news/64643/',
-        'https://unn.ua/en/news/russias-state-duma-threatened-europe-with-a-nuclear-catastrophe-over-a-fake-conversation-between-macron-and-burnham',
-        'https://meduza.io/en/news/2026/12/08/russia-s-state-duma-calls-on-european-parliaments-to-investigate-a-fake-transcript-of-macron-and-british-prime-minister-andy-burnham-plotting-to-blockade-kaliningrad',
-        'https://tass.com/politics/2231577',
+        'https://tass.com/politics/2231251',
+        'https://en.apa.az/cis-countries/russian-state-duma-adopts-appeal-to-european-parliaments-over-transcript-of-macron-burnham-conversation-540911',
+        'https://wisevoter.com/world/uk/2026/12/09/burnham-condemns-putin-fake-macron-transcript',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber, unchanged. Zagreb airport closed for about 3 hours on 7 Dec after a bomb hoax, part of the wave of hoaxes since November. Zelensky warns of hybrid attacks on London's financial sector; nothing has happened so far. Cyber: no confirmed new attack on European infrastructure on 7–8 Dec, with 55 known attacks in Europe so far in December. Baltic GPS jamming remains high. Estonia's road border stays shut. Not current: the Île Longue drone overflight (2025) and earlier airport drone closures. Single source: HMS Prince of Wales targeted by a drone in the Red Sea.",
+      note: "Amber, unchanged. No new sabotage, cable cut or major airport closure in Western Europe on 8-9 Dec. Estonia-Russia crossings closed; first deportation via Narva on 8 Dec (single source); Latvia tightening checks. Zagreb airport closed 7 Dec on a hoax bomb threat; Larnaca briefly halted 8 Dec over a drone. Baltic GPS jamming persists. Continental grid frequency sagged for 27 min on 7 Dec (no outage) amid cold, windless weather and German gas storage below 50%. IRGC claims mines hit tankers in Hormuz (Iranian source only); transits about 33/day vs about 138.",
       sources: [
-        'https://aviationa2z.com/index.php/2026/12/07/zagreb-airport-closed-after-turkish-airlines-737-bmb-threat/',
-        'https://www.yahoo.com/news/world/articles/zelenskyy-warns-uk-threat-russian-062400127.html',
-        'https://fmcybersecurity.com/en/insights/attacks/europe/2026-12/',
+        'https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472',
+        'https://www.euronews.com/2026/12/07/bomb-threat-against-turkish-airlines-flight-forces-temporary-closure-of-airport-in-croatia',
+        'https://www.intellinews.com/no-blackout-alert-in-germany-but-europes-grid-sagged-for-27-minutes/',
+        'https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green. Feed (8 Dec close): VIX 21.83, gold 3782.5, Brent 90.67; the EUR/CHF fetch failed (HTTP 503), and the ECB reference rate was 0.9278 (franc weaker, no safe-haven bid). US stocks rebounded on 8 Dec (S&P +0.5%); Europe was slightly lower before the Fed. Brent is about $90 despite five tanker attacks in the Gulf of Oman since 4 Dec; UKMTO has raised its threat level to 'substantial'. TTF gas in the high €70s, with EU storage 61% full against 74% a year ago. Bitcoin about $46–47k. Asia fell on Wednesday on chip stocks. Fed decides today (25bp hike about 94% priced); US CPI and SNB on 10 Dec.",
+      note: "Green. Fed hiked 25bp to 4.00-4.25% on 9 Dec (12-0); US indices flat, Europe up (FTSE record), Asia relief rally. VIX about 20.7 (down from 21.8). Gold about 3,770-3,860 (feed 3,808), no safe-haven spike. Brent settled 90.10 (feed 87.49). EUR/CHF about 0.928-0.930, no franc bid. TTF about 76/MWh, down 4%. Bitcoin about 50k. Today: SNB (hold at 0% expected) and US CPI.",
       sources: [
-        'https://stockmarketwatch.com/digest/2026-12-08',
-        'https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html',
-        'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-chf.en.html',
+        'https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html',
+        'https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-09',
+        'https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta/',
+        'https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background only). Fighting in the Strait of Hormuz continues. Iran attacked a Qatari LNG tanker on 7 Dec, the IRGC claims tankers hit mines, the US is striking anti-ship sites almost daily, and new US sanctions came on 8 Dec. Houthi–Saudi is escalating: a strike damaged Riyadh's Kingdom Centre tower on 9 Dec, injuring at least 13. Israel's confidence vote on the Eisenkot government is due between 10 and 14 Dec and looks uncertain. Iran says NPT withdrawal 'assessments are under way', but there is no vote or notice. No nuclear tests.",
+      note: "Amber (background, capped). Russia-NATO confrontation over the fake transcript, US shutdown risk with a possible EUCOM drawdown, Hormuz disruption, North Korean missile tests and the Japan nuclear debate all persist. G20 on 14-15 Dec without Putin.",
       sources: [
-        'https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality',
-        'https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/',
-        'https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh',
+        'https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government',
+        'https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/',
       ],
     },
   },
   logistics: {
     status: 'amber',
-    note: "Amber, easing. The French tug strike was suspended on 8 Dec and ports are returning to normal, but an unlimited strike notice applies from 15 Dec if the France–Commission meeting on 14 Dec fails. Grand Est fuel: 9% of stations had problems on 8 Dec, down from 10% on 7 Dec; Haut-Rhin was about 19% on 3 Dec (aggregator), concentrated at TotalEnergies stations. Weather today: yellow snow/ice in Doubs, Jura, Haut-Rhin and Belfort until mid-afternoon; orange in Haute-Saône (next to the A36), Vosges, Haute-Marne and Meurthe-et-Moselle. A thaw this afternoon; no warnings for Thursday. Snow to low levels in Switzerland this morning. Ferries running. Rail strikes on TGV Sud-Est 10–14 Dec; airport strike notice for Roissy and Orly 17–20 Dec. No Donegal warnings.",
+    note: "Amber, easing further. Tug strike suspended; Brussels meeting 14 Dec, unlimited notice from 15 Dec. Grand Est fuel: 8% of stations with problems (9 Dec 09h), improving. 9 Dec snow (Haute-Saone/Vosges orange) giving way to a thaw today. Swiss A16 roadworks south of Valbirse; northern route via Moutier-Delemont-Boncourt unaffected. Ferries and Swiss/Dublin airports normal. Local SUD-Rail TGV Sud-Est notice 10 Dec 19:00 to 14 Dec 09:00; ADP (Roissy/Orly) strike 17-20 Dec. Donegal mild; unsettled and windy from 12-13 Dec.",
     sources: [
-      'https://www.meretmarine.com/fr/marine-marchande/remorquage-portuaire-les-marins-suspendent-leur-greve-le-preavis-reste-sur-la-table',
       'https://www.prix-carburants.gouv.fr/disponibilites-carburants',
-      'https://www.ouest-france.fr/meteo/neige-et-verglas-quatre-departements-de-lest-en-vigilance-orange-des-chutes-de-neige-et-des-pluies-verglacantes-attendues-cfe99ee2-f38d-11f1-9da8-b471bf7a4477',
-      'https://infostourisme.com/a-la-une/prochaine-greve-france-decembre-2026-roissy-orly-noel/2026/',
+      'https://lesinguliersete.fr/les-remorqueurs-suspendent-la-greve-et-gardent-un-preavis-illimite-pour-decembre/',
+      'https://www.rts.ch/info/regions/berne/2026/article/a16-transjurane-les-travaux-provoquent-d-importants-bouchons-29414044.html',
+      'https://www.volclaim.com/actualite-aerienne/greve-aeroports-de-paris-adp-17-20-decembre-2026-roissy-orly.html',
+      'https://extra.ie/2026/12/08/news/irish-news/weekend-weather-forecast-dull',
     ],
   },
 };
