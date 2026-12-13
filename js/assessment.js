@@ -2,97 +2,98 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-12: daily check, compiled from dated news search results. Source
+// 2026-12-13: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-12',
-  issuedAt: '2026-12-12T05:57:34Z',
+  date: '2026-12-13',
+  issuedAt: '2026-12-13T05:57:40Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber (mid-band), unchanged. Heavy Russian strike overnight into 11 Dec (about 28-34 missiles incl. 29 Kh-101 and 130-150 drones on 12 regions; Kyiv's Pivdennyi Bridge and power plants hit; at least 6-13 killed). No confirmed deployment yet under Putin's 10 Dec Kaliningrad reinforcement order; Zelensky's 40,000-troop claim is unverified and Lithuania sees no movements. Lithuania's transit order still a draft. Moldova reports 8 Russian airspace violations in a week; no NATO airspace violation 10-12 Dec. US blockade of Iran continues (170 ships redirected). Eisenkot government sworn in. No direct NATO-Russia combat, no Article 4/5.",
+      note: "Amber (mid-band), unchanged. Heavy Russian strikes continued (10-11 Dec: about 150 drones and 30 cruise missiles on 12 regions; two buses hit in Zaporizhzhia, at least 25 killed). Trump says Putin agreed holiday ceasefires for 31 Dec-2 Jan and 6-8 Jan (11 Dec call). Kaliningrad: no confirmed new deployments after Putin's 10 Dec order, but one OSINT analyst counted a record 6 Il-76 arrivals on 9 Dec (cargo unknown; Dec 1-9 total near last year's). Lithuania sees no Russian troop movements; transit order still a draft. No airspace incursions 11-13 Dec. US blockade of Iran continues; Houthi-Saudi strikes continue. No direct NATO-Russia combat, no Article 4/5.",
       sources: [
-        'https://www.usnews.com/news/world/articles/2026-12-11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge',
-        'https://www.washingtontimes.com/news/2026/dec/11/russian-strikes-ukraine-kill-least-13-people-overnight-major/',
-        'https://thedefensepost.com/2026/12/10/russia-strengthen-kaliningrad/',
-        'https://united24media.com/world/putin-vows-to-militarize-kaliningrad-further-and-expand-russias-land-corridor-to-occupied-crimea-25112',
-        'https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736',
+        'https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512',
+        'https://www.nst.com.my/world/world/2026/12/1597289/russia-hits-ukraine-buses-killing-25-putin-agrees-holiday-truce',
+        'https://united24media.com/world/russia-flies-record-six-il-76-transports-into-kaliningrad-as-kyiv-warns-of-40000-strong-army-25161',
+        'https://militarnyi.com/en/news/lithuania-sees-no-threat-from-kaliningrad/',
+        'https://www.cnbc.com/amp/2026/12/07/iran-trump-war-hormuz-oil.html',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, near amber. The Sarmat NOTAM window (8-10 Dec) passed with no confirmed launch; watch for a new NOTAM. No Russian or NATO nuclear exercise or readiness change. US Navy stood up the 9th Fleet on 10 Dec to command SSBNs and E-6B aircraft (organisational, not an alert). Space Command nominee told Congress Russia is developing the Sputnik-S nuclear ASAT; Russia has stopped registering military satellites with the UN. No launch.",
+      note: "Green, near amber. No Sarmat launch confirmed after the 8-10 Dec window; watch for a re-issued NOTAM. No strategic exercise or readiness change. Sputnik-S nuclear ASAT: German intelligence assessed a launch possible 'as early as December'; none seen. Netherlands and Denmark joined France's forward-deterrence scheme (policy, not alert). Japan announced a record five-year defence plan (12 Dec).",
       sources: [
-        'https://interestingengineering.com/military/russia-satan-2-icbm-test-launch',
-        'https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/',
-        'https://www.axios.com/2026/12/10/russia-un-regulations-satellite-registration',
+        'https://militarnyi.com/en/news/russia-tests-sarmat-missile/',
+        'https://www.tomshardware.com/tech-industry/space/russia-readying-nuclear-armed-satellite-that-could-destroy-every-low-earth-orbit-satellite-report-claims-kremlin-blasts-sputnik-s-claims-as-unfounded-allegations-and-propaganda',
+        'https://www.france24.com/en/france/20261203-denmark-to-sign-nuclear-deterrence-scheme-with-france',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green. No civil-defence alerts, shelter openings, leadership relocations or continuity moves in Russia, NATO states, Switzerland or Ireland. No unusual E-4B activity. Background only: Poland's 2027-31 civil-defence budget; Ireland pledged EUR 3m for shelters in Ukraine (8 Dec).",
+      note: "Green. No civil-defence alerts, shelter openings, leadership relocations, Doomsday aircraft activity or continuity moves in Russia, NATO states, Switzerland or Ireland.",
       sources: [
-        'https://www.kyivpost.com/post/92087',
-        'https://wisevoter.com/world/2026/12/08/ireland-pledge-ukraine-civil-protection-shelters',
+        'https://euinsider.eu/news/europe-civil-defense-bomb-shelters-rebuild-2026',
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green (eased). US shutdown averted: the Senate passed the stopgap 82-14 late on 11 Dec, funding to 19 Mar 2027; Hegseth's contingency memo was never signed. Rubio has not ruled out withdrawing thousands of US troops from Europe anyway (watch). EU ambassadors agreed the 22nd sanctions package on 11 Dec; ministers adopt it 14 Dec. Talks channel open: Peskov briefed on prospects for three-way talks (11 Dec); prisoner swap still planned before Christmas, no date. No expulsions or embassy drawdowns.",
+      note: "Green, firmly. Trump and Putin spoke for 45 minutes on 11 Dec: holiday ceasefires agreed (31 Dec-2 Jan, 6-8 Jan; 24-26 Dec under consideration) and a 3,404-prisoner swap set for 15-16 Dec in Belarus. Trump signed the stopgap on 12 Dec (to 19 Mar 2027). EU 22nd sanctions package goes to ministers 14 Dec. No expulsions or drawdowns. Watch: Rubio's possible US troop cuts in Europe (no announcement).",
       sources: [
-        'https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown',
-        'https://www.foxnews.com/politics/us-troops-could-leave-europe-even-shutdown-crisis-averted-rubio-says',
-        'https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/',
-        'https://tass.com/politics/2233639',
+        'https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays',
+        'https://www.washingtontimes.com/news/2026/dec/11/trump-says-putin-agrees-holiday-ceasefires-exchange-3404-prisoners/',
+        'https://www.kyivpost.com/post/92757',
+        'https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber (high), not red: no ultimatum with a deadline, no readiness announcement, no silence. Medvedev (reported 11-12 Dec, low-tier sources only) said Russia could answer a massive non-nuclear attack with a nuclear strike and told UK/French leaders to study the doctrine; this restates doctrine. No new Lavrov, Shoigu or Duma statements. No new Macron/Burnham response to Putin's 10 Dec demand (their denial dates from 4 Dec).",
+      note: "Amber (high), not red: no ultimatum with a deadline, no readiness announcement, no silence. Medvedev on 11 Dec, to visiting MEPs in Moscow, said a massive non-nuclear attack 'could be followed by a nuclear response' and told Burnham to study the doctrine (TASS and United Russia; no major Western outlet). Doctrine restatement, not tied to an event. No new Peskov, Lavrov or Duma statements. No personal Macron/Burnham denial; France says propaganda does not deserve a reply.",
       sources: [
+        'https://tass.com/politics/2233945',
         'https://tafs.uz/en/2026/12/12/medvedev-says-russia-could-respond-with-nuclear-strike-to-a-massive-non-nuclear-attack',
-        'https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference',
         'https://english.nv.ua/nation/putin-comments-for-the-first-time-on-fake-macron-burnham-call-50666876.html',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber, holding. Correction: the Amsterdam GPS jamming noted yesterday happened on 9 Nov, not 10 Dec (the 10 Dec item was commentary). No new sabotage, cable cut, airport drone closure, grid outage or major cyberattack in CH, FR, DE, UK or IE on 10-12 Dec. UKMTO reported a vessel hit by an unknown projectile off Khasab, Oman on 11 Dec. Estonia's Russian border stays closed; Baltic GNSS jamming persists.",
+      note: "Amber. Serbia, 12 Dec: explosions at the Prva Iskra explosives plant near Belgrade killed 11 and injured about 1,700; the defence minister says sabotage is 'not ruled out' (cause under investigation, plant director points to an accident). Estonia's interior minister on 12 Dec called Russia's sabotage campaign 'a war against Europe'. UKMTO: tanker hit by an unknown projectile off Khasab on 11 Dec, crew safe. Baltic GNSS jamming persists. Nothing new in CH, FR, DE, UK or IE.",
       sources: [
-        'https://www.theflightbrief.com/articles/schiphol-gps-interference-rdi-investigation',
-        'https://www.world-today-news.com/uk-reports-tanker-struck-by-unknown-projectile-near-strait-of-hormuz-off-oman/',
-        'https://v4rde.io/insights/gnss-jamming-baltic-fixed-core',
+        'https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents',
+        'https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds',
+        'https://united24media.com/world/russias-sabotage-campaign-is-becoming-more-dangerous-and-could-cost-lives-estonia-warns-25171',
+        'https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-hormuz-ukmto-says',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green. VIX closed 23.25 on 11 Dec (-11% from 26.23). S&P +0.3%, Dow -0.3% (week about -3.2% to -3.5%, driven by the Fed hike and AI-funding worries); STOXX 600 -0.6%, SMI -0.3%. Brent fell up to 6% intraday to 84.77, lowest since August, on Iran de-escalation hopes (House war-powers vote, Eisenkot replacing Netanyahu). Gold about 3,670-3,740, no safe-haven bid; EUR/CHF about 0.930-0.932 (franc weaker after the SNB hold). Bitcoin about 47k.",
+      note: "Green (weekend). Friday 11 Dec: Brent settled 84.77 (-6%, lowest since August, about -7.5% on the week) on Iran de-escalation hopes; TTF 74.7 EUR/MWh (two-month low); gold flat about 3,720; EUR/CHF 0.928 (SNB reference); VIX 23.25. Bitcoin about 47.6k in 'extreme fear'. Next week: ECB and BoE expected to hike on 17 Dec, BoJ on 18 Dec.",
       sources: [
-        'https://ceoeconomy.com/article/nyse-market-close-2026-12-11',
-        'https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html',
-        'https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html',
-        'https://finscans.com/news/2026/12/10/swiss-franc-slips-as-markets-price-66-chance-of-march-2027',
+        'https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/',
+        'https://serbia-energy.eu/dutch-ttf-gas-falls-to-two-month-low-as-lng-arrivals-outpace-storage-draw/',
+        'https://www.snb.ch/en/the-snb/mandates-goals/statistics/statistics-pub/current_interest_exchange_rates',
+        'https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background, capped), slight easing. Iran de-escalation hopes after the House war-powers vote (213-208, non-binding) and Netanyahu's exit, but no Hormuz deal and Gulf exports about 28% of pre-war. North Korea's 9-10 Dec launches. US-Europe strain over possible troop withdrawals. G20 at Doral 14-15 Dec: Xi confirmed with a Trump meeting expected; Lavrov for Russia.",
+      note: "Amber (background, capped). The Kaliningrad dispute, possible US troop cuts in Europe, the Iran blockade (Iran closing schools and offices over energy shortages), North Korea's 9-10 Dec launches and the PLA's East China Sea patrols against Japan persist. G20 at Doral 14-15 Dec: Xi in person with a Trump dinner; Lavrov for Russia; Trump says Putin may join by video (unconfirmed).",
       sources: [
-        'https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/',
-        'https://political.org/2026/12/11/china-confirms-xi-jinping-will-attend-g20-summit-at-trumps-doral-resort-in-miami/',
-        'https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/',
+        'https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza',
+        'https://www.france24.com/en/live-news/20261211-weakened-trump-seeks-to-bedazzle-g20-at-his-golf-club',
+        'https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations',
       ],
     },
   },
   logistics: {
     status: 'amber',
-    note: "Amber, easing; could drop to green after 14-15 Dec if the tug strike does not resume. Tug strike suspended, unlimited notice from 15 Dec; France-EU technical meeting 14 Dec (Cherbourg not named in reports). Grand Est fuel: 7-8% of stations with difficulties (11 Dec 09:00). Snow warnings lifted on the French route; no warnings found for the weekend. Ferries running; no December cancellations. ADP strike at Roissy/Orly 17-20 Dec; possible easyJet Portugal crew strike 19-23 Dec (single source). Donegal: rain and fog, no land warnings. US shutdown averted.",
+    note: "Amber, easing; decision point 14-15 Dec. Tug strike resumes from 15 Dec if Monday's Brussels meeting fails (Cherbourg was hit in the earlier strike; ro-pax ferries may not need tugs, unconfirmed). Grand Est fuel stable at 8%. Yellow snow/ice warning for Doubs, Jura, Haute-Saone and Belfort until about 09:00 today, milder after. Brittany Ferries Cherbourg-Rosslare running. ADP strike 17-20 Dec. easyJet Portugal strike of 19-23 Dec was cancelled; a new one is reported for 30 Dec-3 Jan (single source). Donegal: no warnings, wet and breezy.",
     sources: [
-      'https://sevenradio.fr/2026/12/09/le-havre-soulagement-sur-les-quais-la-greve-des-remorqueurs-est-mise-en-pause',
+      'https://www.meretmarine.com/fr/marine-marchande/remorquage-portuaire-les-marins-suspendent-leur-greve-le-preavis-reste-sur-la-table',
       'https://www.prix-carburants.gouv.fr/disponibilites-carburants',
-      'https://www.irishtimes.com/environment/2026/12/11/spells-of-rain-and-fog-expected-over-the-weekend-met-eireann-says/',
-      'https://www.cestlagreve.fr/greve/aeroports-paris-decembre-2026/',
+      'https://cnews.fr/france/2026-12-12/neige-verglas-voici-les-11-departements-placés-en-vigilance-jaune-ce-dimanche',
+      'https://www.theportugalnews.com/news/2026-11-20/easyjet-cabin-crew-cancel-december-strike-in-portugal/1119484',
+      'https://www.met.ie/warnings/today',
     ],
   },
 };
