@@ -2,50 +2,51 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-20: daily check, compiled from dated news search results. Source
+// 2026-12-21: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-20',
-  issuedAt: '2026-12-20T05:57:07Z',
+  date: '2026-12-21',
+  issuedAt: '2026-12-21T05:57:02Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber (upper band), unchanged in status. New on the NATO edge: drones struck 3 commercial ships off Romania's Black Sea coast on 18 Dec (Romania blames Russia) and a further ship was hit near Sulina; European Council President Costa condemned Russian attacks in Romanian waters (20 Dec). A reported Romanian F-16 drone shoot-down on 19 Dec is unconfirmed. No Article 4/5, no NATO-Russia exchange of fire. Gulf: the IRGC threatens 'decisive measures' against ship-to-ship transfers and claims two more tankers mined east of Hormuz (19 Dec, US denies); Washington Post says Iran is widening attacks as talks stall and Trump calls the ceasefire 'on massive life support'. Hormuz traffic about 80% below pre-war. No US-Iran warship clash. Ukraine: routine-scale Russian strike overnight 19 Dec (3 ballistic missiles, 155 drones); ISW sees no significant Russian advances. Yemen: Taiz fighting continues. No North Korean launch since 16 Dec.",
+      note: "Amber (upper band), unchanged in status; two theatres heating, neither a direct state-on-state clash with a nuclear power. Black Sea: drones hit three merchant ships near Sulina in Romanian waters on 18 Dec (one captain missing); Romania's Defence Ministry confirms its F-16s shot down a drone over the Black Sea on 19 Dec; President Dan said on 20 Dec the drones were Russian, launched from Crimea. NATO held a council discussion; reports differ on whether NATO formally blamed Russia. No Article 4 request, no further ship hits after 18 Dec. Gulf: IRGC claims two 'non-compliant' tankers mined (20 Dec); UKMTO reports projectile hits on a tanker (20 Dec) and a bulk carrier (21 Dec); CENTCOM says it has diverted 174 vessels and disabled 7 under the blockade; Rubio says the US is 'not close' to ending the Iran war. No US-Iran warship clash. Correction: the 'ceasefire on massive life support' quote in yesterday's note was Trump's from May 2026. Ukraine: 200+ Ukrainian drones and missiles on the Crimean Bridge overnight 20 Dec (rail halted, Crimea blacked out); Russia launched 311 drones the same night.",
       sources: [
-        'https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/',
-        'https://www.business-standard.com/amp/world-news/how-nato-states-on-black-sea-are-being-drawn-into-ukraine-war-escalation-126122000164_1.html',
-        'https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-ship-ship-transfers-face-decisive-measures-two-tankers-hit',
-        'https://washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks',
-        'https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026',
+        'https://thedefensepost.com/2026/12/19/romanian-f-16s-shoot-down-drone-over-black-sea/',
+        'https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/',
+        'https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea',
+        'https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html',
+        'https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, near amber. No Russian nuclear exercise, SSBN or bomber activity, unusual NOTAMs or Burevestnik/Poseidon news found for 18-20 Dec; no US/UK/French posture change or DEFCON reports. A Duma deputy's 'France-sized' Sarmat remark is words, not action. North Korea's plenary entered day 2 on 19 Dec with Kim's speech on 2027 priorities; no nuclear or military decisions published yet (see strategic).",
+      note: "Green, near amber. No Russian nuclear exercise, SSBN or bomber activity, unusual NOTAMs or Sarmat/Burevestnik/Poseidon events found for 19-21 Dec; no US/UK/French posture change or DEFCON reports. North Korea's plenary is in its fourth day, with draft decisions going to a Politburo session on 21 Dec; 'additional measures to strengthen nuclear forces' expected but not yet announced (see strategic).",
       sources: [
-        'https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261220/n-koreas-key-party-meeting-enters-2nd-day-no-mention-yet-of-military-foreign-policy',
-        'https://www.timesofdefence.com.tr/russian-lawmaker-invokes-rs-28-sarmat-icbm-to-warn-of-france-sized-strike-after-putin-claims-entry-into-service/',
+        'https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green. No civil-defence alerts, shelter activations, leadership relocations or Doomsday-aircraft activity found for 18-20 Dec in Russia, NATO states, Switzerland or Ireland.",
+      note: "Green. No civil-defence alerts, shelter activations, leadership relocations or Doomsday-aircraft activity found for 19-21 Dec in Russia, NATO states, Switzerland or Ireland.",
       sources: [
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green, with strain. Rubio called the holiday ceasefires and prisoner exchange 'a very positive development' with 'still work to be done' (about 19-20 Dec); this softens yesterday's report (Politico, 18 Dec) that he had stopped taking Zelensky's calls. No talks broken off, no new round scheduled; Kremlin denies trilateral-talk reports. Holiday truces (24-26 Dec, 31 Dec-2 Jan, 6-8 Jan) still stand. Prisoner exchange: 1,002 per side done, ~700 per side remaining, no date. EU Council adopted the 22nd package on 17 Dec (economic sanctions extended for three years); no Russian countermeasures found. EU signed a defence-industry pact with Ukraine (about 20 Dec). No expulsions, drawdowns or consulate closures 18-20 Dec. US-Iran talks deadlocked.",
+      note: "Green, watch Romania. NATO held a dedicated council discussion on the Black Sea ship strikes; Romania is in 'permanent contact' with NATO and keeps Article 4 open; the EU condemned the attacks; Russia's MFA blames Kyiv. No ambassador expulsions or summonses found yet. Ukraine talks: Rubio (20 Dec) says the sides are 'not yet ready' for a final deal; Witkoff wants an immediate follow-up round (Abu Dhabi or elsewhere); Russia is stalling over European participation, and Kyiv refuses talks without Europeans. Not broken off. Holiday truces: details unsettled (Rubio speaks of two 72-hour pauses; Russia announced three 48-hour pauses). Prisoner exchange: ~700 per side remaining, no date. Russia promised a 'proper response' to the EU 22nd package; none yet. Qatar's US-Iran mediation continues without a breakthrough.",
       sources: [
-        'https://www.tribuneindia.com/news/usa-news/rubio-says-theres-still-work-to-be-done-for-permanent-peace-in-ukraine-war-welcomes-holiday-ceasefire',
-        'https://www.eurointegration.com.ua/eng/news/2026/12/17/7252352/',
-        'https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/',
+        'https://www.usnews.com/news/world/articles/2026-12-19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea',
+        'https://bnn-news.com/world/nato-to-discuss-attacks-on-ships-in-the-black-sea-3nmg8bv',
+        'https://en.lb.ua/news/2026/12/20/55430_russia_ukraine_yet_ready_final.html',
+        'https://aa.com.tr/en/russia-ukraine-war/us-eyes-immediate-follow-up-russia-ukraine-peace-talks/4161228',
+        'https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, steady. No new Russian nuclear statement found for 19-20 Dec beyond the low-key 18-19 Dec items (Zakharova on doctrine and 'catastrophic consequences' of a Russia-NATO clash; Galuzin's claim that neighbours are ready to host nuclear weapons; Medvedev on AI in deterrence). No ultimatum, readiness announcement or sudden silence. Lower to green only after a further quiet week (from 19 Dec).",
+      note: "Amber, steady. No new Russian nuclear statement found for 19-21 Dec (Putin, Medvedev, Peskov, Lavrov, Zakharova, Ryabkov, Galuzin, Shoigu). Latest items remain the low-key 18-19 Dec remarks (Zakharova on doctrine, Galuzin on neighbours hosting nuclear weapons, Medvedev on AI). No ultimatum, readiness announcement or sudden silence. Lower to green if quiet holds to about 26 Dec.",
       sources: [
         'https://tass.com/politics/2237819',
         'https://tass.com/politics/2238235',
@@ -53,37 +54,36 @@ window.Assessment = {
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber. Coevorden-Bad Bentheim: equipment stolen from three technical huts on the German side; operator says sabotage 'highly likely' (Railway Gazette, 17 Dec); no arrests. Bedag cyberattack on Canton Bern: no update since 12 Dec (no ransom demand, data theft not ruled out). Serbia's Prva Iskra blast: cause still undetermined. No new cable, grid, pipeline, airport-drone or GPS-jamming event found 18-20 Dec. Black Sea and Gulf shipping attacks are counted under conventional.",
+      note: "Amber. Newly found: a cyberattack on Poland's Orlen on 17 Dec halted gas trading, cut IT links at the Plock refinery and shut stations in Lithuania; the company said it was likely 'from the East' (restart not yet reported). Coevorden-Bad Bentheim: equipment stolen from three technical rooms, sabotage 'highly likely', full service expected from 21 Dec, no arrests. Bedag (Canton Bern) and Prva Iskra (Serbia): no updates. No new cable, grid, airport-drone or GPS-jamming event found 19-21 Dec. Black Sea and Gulf shipping attacks are counted under conventional; Houthi attack on Jazan port (about 20-21 Dec) noted as Gulf context.",
       sources: [
+        'https://www.thestar.com.my/tech/tech-news/2026/12/17/poland039s-orlen-hit-by-cyberattack-halts-gas-trading',
         'https://www.railwaygazette.com/germany/2026/12/17/sabotage-suspected-as-disruption-mars-revival-of-german-dutch-cross-border-passenger-service/',
-        'https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-greifen-it-infrastruktur-der-bedag-an',
-        'https://www.eurointegration.com.ua/eng/news/2026/12/14/7252091/index.amp',
+        'https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-21-2026',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green. Week to 18 Dec: US equities risk-on (S&P 500 up about 3% on the week), VIX about 17-18. Brent about 88-90, up about 5-6% on the week on the Gulf tanker attacks, the only geopolitical premium. Gold about 3,655-3,680, second weekly loss (rate expectations dominate); EUR/CHF about 0.93, no franc bid. No weekend safe-haven moves found.",
+      note: "Green. Monday 21 Dec: Asian stocks up (Nikkei about +1.5%, Kospi about +2%). Brent about 90.8, up about 5-6 dollars in a week on Gulf shipping attacks, the only geopolitical premium. Gold about 3,675, slightly up after a 2% weekly fall; EUR/CHF about 0.93; VIX last about 17-18. No broad safe-haven flows.",
       sources: [
-        'https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks',
-        'https://blog.pmi.ky/2026/12/18/the-precious-metals-week-in-review-december-18th-2026/',
+        'https://business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html',
+        'https://www.nationthailand.com/news/world/40074861',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background, capped), pressure rising. North Korea's plenary (opened 18 Dec) has 'additional measures to strengthen nuclear forces' on the agenda; decisions expected in the next few days. Iran widening its shipping campaign, US-Iran ceasefire 'on massive life support' (Trump). Black Sea spillover pulling Romania closer to the war. No arms-control talks (New START expired Feb 2026). No China-Taiwan drills found yet; late-December drills occurred last year, so watch.",
+      note: "Amber (background, capped), pressure rising. North Korea's plenary (since 18 Dec) is ratifying decisions, with stronger nuclear forces expected; closing communique likely 22-23 Dec. Iran war: Rubio says the US is 'not close' to a resolution. Black Sea spillover is drawing Romania and NATO closer to the war. No arms-control talks (New START expired Feb 2026). No China-Taiwan drills found yet; watch the 29-30 Dec anniversary of last year's drills.",
       sources: [
-        'https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting',
-        'https://www.nbcnews.com/world/iran-war',
+        'https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions',
+        'https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html',
       ],
     },
   },
   logistics: {
     status: 'green',
-    note: "Green. No routes suspended, no sell-outs or price spikes found. Donegal/western yellow wind warning (19-20 Dec) expired overnight; no ferry cancellations reported. Dublin Airport expects 20 Dec to be its busiest pre-Christmas day (~106k passengers) and closes on 25 Dec; Ryanair added 275k Christmas seats to and from Ireland. Paris: ADP strike reported cancelled by a 16 Dec deal, though some outlets still list Air France/Transavia notices to 26 Dec (not on the Zurich-Dublin route). French tug strike: notice open, no restart found. Grand Est fuel last reported 7% of stations with difficulties (16 Dec). No MeteoSwiss or Meteo-France warnings found.",
+    note: "Green. No routes suspended, no sell-outs or price spikes found. Weekend yellow wind warning for Donegal has expired; no new Met Eireann warnings or ferry cancellations found. Paris: ADP notice ended 20 Dec; Air France pilots lifted their notice, cabin crew still called out to 26 Dec (not on the Zurich-Dublin route). The CGT rail strike from 22 Dec reported yesterday was a 2025 notice; no 2026 Christmas rail strike call. French tug strike: notice open, no restart found. Grand Est fuel last reported 7% of stations with difficulties (16 Dec). Swiss outlook mild, no snow warnings. No Zurich/Geneva/Basel/Dublin cancellations found.",
     sources: [
-      'https://extra.ie/2026/12/19/news/eight-counties-weather-warning-wind',
-      'https://www.rustourismnews.com/2026/12/14/dublin-airport-expects-1-1-million-christmas-travelers-before-closing-on-december-25/',
-      'https://air-journal.fr/2026-12-17-greve-evitee-a-roissy-et-orly-adp-et-les-syndicats-signent-un-accord-a-la-veille-des-vacances-de-noel-5282027.html',
+      'https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026',
+      'https://www.actu-alt-plus.com/idees-solutions/prochaine-greve-sncf-decembre-2026-noel-preavis/42679/',
     ],
   },
 };
