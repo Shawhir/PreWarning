@@ -2,86 +2,87 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-24: daily check, compiled from dated news search results. Source
+// 2026-12-25: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-24',
-  issuedAt: '2026-12-24T05:57:00Z',
+  date: '2026-12-25',
+  issuedAt: '2026-12-25T05:56:47Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber (upper band), unchanged in status. US-Iran: the IRGC says it fired missiles at a US Patriot site at Kuwait's Ali Al Salem base (21-22 Dec; Kuwait intercepted missiles and drones, called it a 'dangerous escalation', did not confirm damage), after a US drone strike in Iraq killed 3 Iranians and a Kataib Hezbollah commander (21 Dec). A US aircraft disabled the cargo ship Ken G in the Gulf of Oman (22 Dec); on 23 Dec an LNG tanker was hit by a projectile and Iran claims more vessels on fire. US officials warn hostilities could 'escalate rapidly'; Trump ruled out immediate strikes on Iran. Iran is not a nuclear power, so this cannot make the category red. Ukraine: about 15 missiles on Kyiv energy targets on 22 Dec and a 23 Dec barrage killing at least 17-20, hours before the 48h truce, which began 00:01 Moscow 24 Dec with no violations reported in the first hours. Black Sea: no new ship strikes since 18 Dec. No NATO airspace incursions or North Korean launches found.",
+      note: "Amber (upper band), unchanged in status. NATO edge: Finnish F/A-18s shot down a suspected drone or missile that crossed from Russia near Pihtipudas on 23 Dec, Finland's first shoot-down in its airspace since 1944; launcher (Russian or Ukrainian) unknown, investigation open. Ukraine truce (from 00:01 Moscow 24 Dec) largely holding: Ukraine reports 100+ small-scale Russian violations on day one (FPV drones, artillery, small arms), Russia accuses Ukraine of hundreds of drone launches; no long-range missile or drone strikes reported since it began; Putin calls violations 'minor'. A Russian barrage on 23 Dec killed about 17-19 before the truce. US-Iran: no new strike on Iranian territory or US bases found 23-25 Dec; Trump says 'no rush' to strike but would 'finish it off'; the IRGC's vowed response to the 21 Dec Iraq strike has not come. Gulf shipping: Qatar blames Iran for a strike on the LNG carrier Al Shamal (third Nakilat carrier hit this month); tankers hit off Basra and an LNG carrier near Fujairah (24 Dec). Black Sea: nothing new. No North Korean launch since 16 Dec.",
       sources: [
-        'https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military',
-        'https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062',
-        'https://euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-',
-        'https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire',
-        'https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes',
+        'https://www.washingtontimes.com/news/2026/dec/23/finnish-fighter-jets-shoot-suspected-drone-central-finland/',
+        'https://www.thestar.com.my/news/world/2026/12/23/finland-fighter-jet-shoots-down-drone-in-latest-security-scare',
+        'https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire',
+        'https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes',
+        'https://thedefensepost.com/2026/12/24/qatar-iran-lng-carrier/',
+        'https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/',
       ],
     },
     posture: {
       status: 'green',
-      note: "Green, near amber. No Russian nuclear exercise, SSBN or bomber activity, unusual NOTAMs or Sarmat/Burevestnik/Poseidon events found for 22-24 Dec; no US/UK/French posture change or DEFCON reports. North Korea's 'decisive measures' remain unspecified; the Supreme People's Assembly is due in late December (see strategic).",
+      note: "Green, near amber. No Russian nuclear exercise, SSBN or bomber activity, unusual NOTAMs or Sarmat/Burevestnik/Poseidon events found for 23-25 Dec; no US/UK/French posture change or DEFCON reports. North Korea's 'decisive measures' remain unspecified; the Supreme People's Assembly (end of December) has not yet convened (see strategic).",
       sources: [
-        'https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting',
+        'https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green. No civil-defence alerts, shelter activations, leadership relocations or Doomsday-aircraft activity found for 22-24 Dec in Russia, NATO states, Switzerland or Ireland.",
+      note: "Green. No civil-defence alerts, shelter activations, leadership relocations or Doomsday-aircraft activity found for 23-25 Dec in Russia, NATO states, Switzerland or Ireland.",
       sources: [
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green. The 48h holiday truce started 00:01 Moscow 24 Dec; both sides warn they will respond to violations; next pauses 31 Dec-2 Jan and 6-8 Jan. Peskov (21-22 Dec): next trilateral round hoped for after New Year, Kyiv showing 'little flexibility'; no Putin-Trump call scheduled, a Christmas greeting planned; work on a new prisoner exchange continues (lists being checked). Kuwait's Foreign Ministry calls the Ali Al Salem strike a sovereignty violation. No Russian countermeasures to the EU 22nd package, no Romania-Russia summons, no new expulsions, drawdowns or closures found 22-24 Dec. US-Iran: no contacts found; Qatar channel deadlocked.",
+      note: "Green. Christmas truce in effect (Russia: 00:01 24 Dec to 00:01 26 Dec Moscow time; Ukraine gives 23:01-23:01 Kyiv time); a US European Command monitoring mission with both sides' military intelligence is reported. Peskov (23 Dec) vows an 'instant, large-scale' response to violations and says Europeans have not taken up Moscow's invitation to talks; next trilateral round after New Year, no date; no Putin-Trump call before year-end, Christmas greetings only. Prisoner exchange: further swaps possible, none at Christmas. No Russian countermeasures to the EU 22nd package; no expulsions, drawdowns or closures found 23-25 Dec. US-Iran: no talks; Qatar now publicly blames Iran for hitting its LNG carrier.",
       sources: [
-        'https://www.presstv.co.uk/Detail/2026/12/23/783924/russia-ukraine-christmas-ceasefire-takes-effect-amid-warnings-of-retaliation',
-        'https://english.news.cn/europe/20261221/af9ae0367c474e7e81734b524522293c/c.html',
-        'https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire',
+        'https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217',
+        'https://aa.com.tr/en/politics/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine/4168691',
+        'https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, steady. No Russian nuclear statement, ultimatum or readiness announcement found for 20-24 Dec (five quiet days). Iran vows a 'strong' response and 'painful revenge' to the Iraq strike (conventional threats). North Korea rejects denuclearisation (counted under strategic). Lower to green if Russian quiet holds through 26 Dec.",
+      note: "Amber, steady. Ryabkov (23 Dec, Valdai) said traditional nuclear deterrence is faltering worldwide and doubted arms-control talks can start; analytical, not a threat, but it is a senior nuclear statement, so the quiet clock is reset. No ultimatum, readiness announcement or sudden silence found 22-25 Dec. Peskov's 'instant, large-scale' response pledge concerns truce violations (conventional). Lower to green after a quiet week (from 24 Dec).",
       sources: [
-        'https://middleeastmonitor.com/20261222-iran-threatens-painful-revenge-against-enemies-over-assassinations',
-        'https://abc7ny.com/post/iraq-attack-today-iran-blames-usa-rare-drone-strike-dhi-qar-killed-3-iranians-iraqi-amid-ongoing-war/20187954/',
+        'https://tass.com/politics/2240101/amp',
+        'https://ria.ru/20261223/ryabkov-2140676835.html',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber. New: Poland's CERT named a Russian FSB unit behind attacks on 30 solar and wind farms (21 Dec). Orlen/Tauron: ransomware; Tauron reports possible customer data theft and a ransom demand; ministers point to Russia, no formal attribution. Romania says it foiled several Russian-linked sabotage attempts (18 Dec). Heathrow 27L drone report (21 Dec) still unconfirmed; landings continued. No new cable, pipeline, grid, rail or GPS-jamming event found 22-24 Dec.",
+      note: "Amber. Correction: Poland's 21 Dec naming of FSB Centre 16 concerns attacks on about 30 solar and wind farms and a CHP plant on 29 Dec 2025 (a formal attribution of an old attack; the UK sanctioned the unit the same day), not a new incident. Open items: Orlen/Tauron ransomware (17-18 Dec, ministers point to Russia); Coevorden-Bad Bentheim rail tampering; Bedag (Canton Bern); Prva Iskra. No new cable, pipeline, grid, rail, GPS-jamming or airport-drone event found 23-25 Dec. Hormuz war-risk premiums about 7% of hull value; cover still available.",
       sources: [
         'https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/',
-        'https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/',
-        'https://aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts',
-        'https://dronexl.co/2026/12/22/heathrow-27l-drone-report-ba923-unconfirmed/',
+        'https://www.insurancejournal.com/news/international/2026/12/21/896623.htm',
+        'https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green. 22 Dec: STOXX 600 about +0.6% (banks and defence); S&P 500 at its highest close since 3 Dec (21 Dec). Signals feed 24 Dec: VIX about 15.7, gold about 3,629, Brent about 88.5, EUR/CHF about 0.925. No reaction to the Kuwait strike; no safe-haven flows.",
+      note: "Green. 23 Dec: S&P 500 7,378 (+0.8%), highest since 3 Dec, helped by a six-month US-China trade-truce extension; US 10-year about 5.02%. Brent touched about 94 intraday then fell to about 88.6 (-3.5%) after Trump said there was no immediate plan to strike Iran. Gold about 3,640-3,647, down about 17% on the year. VIX about 15-17 (feed 14.8). EUR/CHF about 0.925. Markets closed 25-26 Dec. No safe-haven flows.",
       sources: [
-        'https://brusselsmorning.com/stoxx-600-rises-0-6-on-bank-gains-tech-lags-frankfurt-2026/107968/',
+        'https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html',
+        'https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html',
+        'https://tradingeconomics.com/commodity/gold/news/612273',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background, capped), pressure rising. US-Iran: direct tit-for-tat (Iraq, Kuwait, Gulf of Oman), US warns of rapid escalation, no talks. North Korea: 'decisive measures' to strengthen nuclear posture, 2027 expansion goals, Supreme People's Assembly due late December. Black Sea: 18 ships hit since October. No arms-control talks. No China-Taiwan drills found yet; watch from 25 Dec (last year's drills ran 29-31 Dec).",
+      note: "Amber (background, capped), pressure rising. Iran widening its Gulf shipping campaign (14 ships struck in 4 days, per Orbital Risk), Trump keeps strike option open. Finland's first shoot-down since 1944 adds to NATO-edge incidents (Romania, Finland). North Korea: nuclear expansion for 2027, Supreme People's Assembly pending. Arms control: Ryabkov doubts talks can start. No China-Taiwan drills found yet; watch 29-31 Dec.",
       sources: [
-        'https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting',
-        'https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324',
+        'https://www.washingtontimes.com/news/2026/dec/23/us-attacks-iranian-figures-could-foreshadow-next-stage-war/',
+        'https://www.insurancejournal.com/news/international/2026/12/21/896623.htm',
       ],
     },
   },
   logistics: {
     status: 'green',
-    note: "Green. No routes suspended, no sell-outs or price spikes found. Met Eireann forecast a relatively mild Christmas Eve and Day; no warning found. Dublin Airport closed 25 Dec, reopens 26 Dec. Paris strike notices (to 26 Dec) reported withdrawn for Air France crews; only relevant if routing via Paris. French tug strike: status unknown, Cherbourg and Roscoff not mentioned. No ferry cancellations, MeteoSwiss or Meteo-France warnings, or Zurich/Geneva/Basel/Dublin cancellations found (search coverage thin for 23-24 Dec).",
+    note: "Green. No routes suspended, no sell-outs or price spikes found (search coverage over Christmas is thin). Dublin Airport closed 25 Dec, normally reopens about 06:00 on 26 Dec; 27 Dec usually the busiest post-Christmas day. No Met Eireann, MeteoSwiss or Meteo-France warnings found; no ferry disruption or Zurich/Geneva/Basel/Dublin cancellations found. No French rail or road strike notices for the holidays.",
     sources: [
-      'https://www.irishtimes.com/environment/2026/12/18/met-eireann-issues-strong-wind-warnings-for-western-counties-throughout-weekend/',
-      'https://airmappr.com/cabin-crew/news/2026-12/air-france-cabin-crew-pilots-christmas-strike-called-off-2026',
+      'https://www.dublinairport.com/latest-news/2024/12/23/dublin-airport-is-ready-for-santa-his-reindeers',
     ],
   },
 };
