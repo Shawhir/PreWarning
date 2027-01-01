@@ -2,89 +2,92 @@
 // applyAssessment). Applied once per issuedAt, and only to readings not
 // checked by hand since. Set to null when there is nothing to publish.
 //
-// 2026-12-31: daily check, compiled from dated news search results. Source
+// 2027-01-01: daily check, compiled from dated news search results. Source
 // pages could not be opened directly, so key facts should be confirmed by hand.
 window.Assessment = {
-  date: '2026-12-31',
-  issuedAt: '2026-12-31T05:57:20Z',
+  date: '2027-01-01',
+  issuedAt: '2027-01-01T05:57:03Z',
   ladder: 2,
   categories: {
     conventional: {
       status: 'amber',
-      note: "Amber (upper band), unchanged in status. Ukraine: the large Russian strike Zelensky warned of came on 30 Dec, hours before the New Year truce: about 55 missiles (15 ballistic, about 40 cruise) and about 350 drones; 310 drones and 38 cruise missiles but only 2 ballistic missiles downed; about 420,000 families lost power, at least one killed in Kyiv, 223 miners trapped in Kryvyi Rih. Truce in force 22:01 CET 30 Dec to 22:01 CET 1 Jan; no reporting yet on whether it holds. Cuba: no further US strikes or Cuban retaliation since 28 Dec; Diaz-Canel called the attack 'limited' (one injured) and put the armed forces on full combat readiness; Trump warns of a 'much more powerful' attack if Cuba responds but says more strikes are 'not what we're looking for'. A Russian naval group reportedly reached Cuba about 25 Dec (before the strike); no new Russian or Chinese military moves found. Cuba is not a nuclear power, so this is not combat between nuclear powers. NATO edge: no new incursions found 29-31 Dec; Poland has not announced its response to the 26 Dec drone. Gulf: two tankers struck off Oman on 28 Dec (one crew member injured); a ship strike off Saudi Arabia reported 30 Dec. No PLA exercise around Taiwan; no North Korean launch since 16 Dec. Correction: the 'may go all the way' quote cited yesterday could not be verified.",
+      note: "Amber (upper band), unchanged in status. Ukraine: the US-brokered New Year truce (22:01 CET 30 Dec to 22:01 CET 1 Jan) is mostly holding at lower intensity; Kyiv claims about 4,000 Russian violations (3 civilians killed, 11 wounded), Moscow claims 420 Ukrainian ones; Russia's MoD pledged to keep it. No Ukrainian strikes on Russia found. Cuba: no further US strikes or Cuban retaliation; anti-aircraft guns deployed in Havana and armour seen at Revolution Square (1 Jan); Copa moved Cuba flights to daylight only. NATO edge: no new incursions found; Poland's response to the 26 Dec drone not yet published. Gulf: Iran hit the tanker Ay-21 on the Oman side of Hormuz (30 Dec); December was the worst month yet for shipping; ISW counts eight tanker attacks in Iraqi waters since 15 Dec, assessed as Iranian or Iran-backed; Trump says 'nothing imminent' but 'Iran is misbehaving', while oil jumped on 31 Dec on reports of possible new US strikes on Iran. No PLA exercise around Taiwan found.",
       sources: [
-        'https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire',
-        'https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466',
-        'https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana',
-        'https://www.staradvertiser.com/2026/12/28/breaking-news/world-leaders-condemn-u-s-strikes-on-cuba-warn-of-escalation/',
-        'https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892',
+        'https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/',
+        'https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294',
+        'https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana',
+        'https://www.upstreamonline.com/energy-security/iran-hits-oil-tanker-as-december-attack-toll-grows/2-1-2094119',
+        'https://www.criticalthreats.org/analysis/iran-update-december-29-2026',
       ],
     },
     posture: {
-      status: 'green',
-      note: "Green, near amber. No Russian nuclear exercise, SSBN or bomber activity, unusual NOTAMs or Sarmat/Burevestnik/Poseidon events found for 29-31 Dec; no US/UK/French posture change or DEFCON reports. Ushakov said Russia would decide its response to the Cuba strike after its services assess it; nothing announced. North Korea's SPA not yet convened.",
+      status: 'amber',
+      note: "Amber (raised from green). North Korea: Kim Jong Un said (reported 30 Dec) that two new strategic missile units will put mobile ICBMs on combat duty from January 2027, with mobile and silo-based ICBMs deployed 'in three directions'; he also condemned the US strikes on Cuba. Reported independently by The Defense Post and Kyunghyang. This is a formal readiness increase by a nuclear power (an action, counted here rather than under rhetoric), and it lifts posture out of the 'near amber' band it has sat in for weeks. Russia: no nuclear exercise, SSBN or bomber activity, unusual NOTAMs or Sarmat/Burevestnik/Poseidon events found 30 Dec-1 Jan; no US/UK/French posture change or DEFCON reports. North Korea's SPA not yet announced.",
       sources: [
-        'https://themoscowtimes.com/2026/12/28/kremlin-calls-us-strike-on-cuba-unprovoked-act-of-aggression-says-may-hurt-ties-a812626',
+        'https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/',
+        'https://www.khan.co.kr/en/article/202612302041017',
       ],
     },
     continuity: {
       status: 'green',
-      note: "Green. No civil-defence alerts, shelter activations, leadership relocations or Doomsday-aircraft activity found for 29-31 Dec in Russia, the US, NATO states, Switzerland or Ireland. Cuba-only: near-daily air-raid sirens and drills; the US Embassy in Havana told Americans to shelter in place.",
+      note: "Green. No civil-defence alerts, shelter activations, leadership relocations or Doomsday-aircraft activity found for 30 Dec-1 Jan in Russia, the US, NATO states, Switzerland or Ireland.",
       sources: [
       ],
     },
     diplomacy: {
       status: 'green',
-      note: "Green, watch. Cuba cut its remaining diplomatic ties with the US and ordered US diplomats out (about 28 Dec); the US Embassy suspended routine consular services. This is an expulsion, but between the US and a non-nuclear state, so judged below the framework's amber bar, which concerns relations between nuclear powers and their alliances. UN Security Council emergency session on 29 Dec (requested by Russia and China) ended after about 3.5 hours with no vote; Guterres called the strikes a breach of international law; Russia, China, France and the UK criticised them; Cuba seeks a General Assembly session. Kremlin: the strike 'could, to some extent' affect US-Russia ties; no suspension of contacts found. Trump claims 'extremely good talks' with Havana figures; Cuba denies any negotiation. Latin America split (Brazil, Mexico, Uruguay against; Argentina, Colombia for). Ukraine: a 350-for-350 prisoner swap began 30 Dec (of about 1,400 planned); Orthodox Christmas truce still planned (5-7 or 6-8 Jan). Poland may expel a Russian diplomat but is 'waiting for now'. No Russia-NATO expulsions found.",
+      note: "Green. Cuba: Diaz-Canel called for dialogue 'without preconditions, on an equal footing' (31 Dec) while vowing not to 'kneel'; no exit deadline set for US diplomats, no ordered departure announced, US aircraft on standby; Trump promised a 'free Cuba' at a meeting with Latin American allies (30 Dec). Russia seeks a UN General Assembly emergency session; no suspension of US-Russia contacts. Ukraine: 350-for-350 swap (30 Dec) and about 700 more with the truce (over 3,400 returned in the series); a 500-per-side swap discussed for about 7 Jan; Orthodox Christmas truce 6-8 Jan reported set, plus a 24-25 Jan truce; Ushakov floats Abu Dhabi talks in January (unconfirmed by US or Kyiv). Iran has not answered the US offer of direct talks. No expulsions, drawdowns or closures found between nuclear powers.",
       sources: [
-        'https://news.un.org/en/story/2026/12/1169085',
-        'https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232',
-        'https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/',
-        'https://qz.com/russia-ukraine-deadly-strikes-prisoner-swap-new-year-ceasefire-123026',
-        'https://news.liga.net/en/politics/news/poland-may-expel-a-russian-diplomat-but-is-waiting-for-now-sikorski',
+        'https://www.bangkokpost.com/world/3379632/what-happens-to-us-diplomats-in-havana-after-cuba-cut-ties',
+        'https://www.witn.com/2027/01/01/cuba-signals-potential-dialogue-after-us-strikes-havana-sees-increased-military-presence/',
+        'https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906',
+        'https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies',
       ],
     },
     rhetoric: {
       status: 'amber',
-      note: "Amber, steady. Ryabkov's 29 Dec interview (arms control must count UK and French arsenals; a reported warning that a European challenge could force Russia to consider nuclear use, single source via Il Sole) remains the latest Russian nuclear reference. Medvedev predicted only 'symbolic' US strikes on Cuba, no nuclear threat. US: Hegseth says Trump 'will finish what we start'. No ultimatum with a deadline or readiness announcement. Putin's New Year address and Kim's New Year statement not yet seen. Lower to green after a week without Russian nuclear references (earliest about 5 Jan).",
+      note: "Amber, steady. Putin's New Year address (31 Dec): troops are 'heroes', 'together we will prevail'; no nuclear, NATO, Cuba or US content reported. Medvedev (about 1 Jan) threatened Western leaders: 'let only ashes remain', 'trembling with fear in 2027' (no explicit nuclear reference, but nuclear-adjacent; restarts the quiet clock). IRGC: 'this time we will end the game' (31 Dec). Kim's New Year speech: no nuclear lines reported (his ICBM deployment is counted under posture). Xi: softer on Taiwan, dropping last year's 'unstoppable'. No ultimatum with a deadline. Lower to green after a week without Russian nuclear or nuclear-adjacent threats (earliest about 8 Jan).",
       sources: [
-        'https://tass.com/politics/2242745',
-        'https://tass.com/politics/2242177/amp',
+        'http://en.kremlin.ru/events/president/news/81786',
+        'https://britbrief.co.uk/politics/diplomacy/medvedev-threatens-european-leaders-in-2027.html',
+        'https://www.presstv.co.uk/Detail/2026/12/31/784559/this-time-we-will-end-the-game-irgc-warns-us',
+        'https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message',
       ],
     },
     infrastructure: {
       status: 'amber',
-      note: "Amber. No confirmed new hybrid attack in Europe found for 29-31 Dec; TenneT Germany's CEO says the grid faces daily cyber and physical incidents. Open items: Orlen/Tauron ransomware; Coevorden-Bad Bentheim rail tampering; Bedag (Canton Bern); Prva Iskra. Hormuz traffic about 80% below pre-war; further tanker attacks off Oman and Saudi Arabia.",
+      note: "Amber. No new hybrid attack in Europe found over New Year (30 Dec-1 Jan). Storm Eric power cuts (about 300,000 homes in Brittany and Normandy) are weather, not sabotage. Open items: Orlen/Tauron ransomware; Coevorden-Bad Bentheim rail tampering; Bedag (Canton Bern); Prva Iskra. Gulf: JMIC threat 'severe'; 11 UKMTO tanker reports in December.",
       sources: [
-        'https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html',
+        'https://www.anews.com.tr/world/2026/12/30/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto',
       ],
     },
     markets: {
       status: 'green',
-      note: "Green. Rate-driven, not fear-driven, moves: S&P 500 7,393 (-0.3%, 29 Dec) then 7,331 (-0.8%, 30 Dec), a third straight loss; Fed minutes say 'almost all' expect further hikes; US 10-year yield about 5.06-5.09%. VIX about 16.8-17.1 (feed's +13.5% overstated; about +8%). Gold about 3,535 (-1 to -1.4%) on yields and a strong dollar. Brent February contract settled 87.03 (-2.6%) on a large US stock build; the feed's -5.9% is wrong. EUR/CHF about 0.921-0.924. No safe-haven rush.",
+      note: "Green. 31 Dec (year-end): S&P 500 7,265 (-0.9%, fourth straight loss; +6-7% for 2026); Dow 49,518; US 10-year yield touched 5.17%. Oil jumped on reports of possible new US strikes on Iran: WTI 80.87 (+5.9%); Brent March about 90 (feed 90.26; unverified). VIX about 17.7-17.9 (+5-7%; the feed's +19.4% is wrong). Gold 3,588 (+1.5%), down about 17% for 2026. EUR/CHF about 0.921. Rate and oil driven; no broad safe-haven flight. US markets closed 1 Jan.",
       sources: [
-        'https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived',
-        'https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/',
-        'https://www.riotimesonline.com/global-economy-briefing-december-30-2026/',
-        'https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1',
+        'https://www.archyde.com/stocks-fall-0-9-final-trading-500-ends-2026/',
+        'https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone',
+        'https://www.world-today-news.com/stocks-fall-final-2026-iran-risk-lifts-yield-hits/',
       ],
     },
     strategic: {
       status: 'amber',
-      note: "Amber (background, capped), pressure rising. US-Cuba rupture: ties cut, more US strikes threatened if Cuba retaliates, Russia and China rally diplomatically with a Russian naval group already in Cuba; the Western hemisphere is now a US-Russia friction point. Ukraine war at full intensity between truces. US-Iran blockade and Gulf attacks continue. Russia ties future arms control to UK and French arsenals. North Korea: nuclear expansion plans for 2027. No PLA drills around Taiwan this year-end so far.",
+      note: "Amber (background, capped). North Korea moves mobile ICBMs onto combat duty from January and links it to the US strikes on Cuba. US-Cuba standoff continues, with Cuba now offering dialogue. US-Iran: IRGC threatens to 'end the game'; oil prices point to market fear of new US strikes. Russia-Ukraine war paused only by short truces; Kremlin floats January talks. Trump's remarks on Taiwan unsettle Taipei; Xi's New Year tone softer. No arms-control talks (Ryabkov: 'nowhere near' New START talks).",
       sources: [
-        'https://aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba',
-        'https://scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba',
+        'https://uk.news.yahoo.com/trumps-taiwan-comments-become-backdrop-053519179.html',
+        'https://tass.com/politics/2241355',
       ],
     },
   },
   logistics: {
-    status: 'green',
-    note: "Green, weather watch. No routes suspended, no sell-outs or price spikes found. Storm Eric (named by Meteo-France) tracks close to southern Ireland on New Year's Eve night: Met Eireann expects sleet, wet snow and ice early on 1 Jan, no substantial accumulation, no warning issued as of 30 Dec. UK Met Office yellow snow warnings (England, Wales) and wind warnings (south-west England) for 1 Jan; Jersey orange wind warning, possible Channel ferry and flight disruption. France: gales in the west and north 31 Dec, possible storm with low snow 1 Jan (no official vigilance confirmed). Switzerland: cold front on New Year's Eve, snow line below 1,000 m. Belgian air traffic control strike notice to 9 Jan, no strike days set. No Irish Sea or Celtic Sea ferry cancellations or Dublin Airport disruption found.",
+    status: 'amber',
+    note: "Amber (raised from green) for weather, not war. Storm Eric (1 Jan): Irish Ferries cancelled four Dublin-Cherbourg sailings on 30-31 Dec and moved passengers to 1-2 Jan; gusts of 100-130 km/h between Brittany and the Cotentin; all trains in Normandy cancelled on 1 Jan; about 300,000 homes without power in Brittany and Normandy. So the road-and-ferry route via Cherbourg is impaired today. The air route is open: no disruption found at Zurich, Geneva, Basel or Dublin. Ireland: Met Eireann yellow snow-ice warning for Limerick, Tipperary, Cork and Waterford 03:00-08:00 1 Jan and a further yellow snow-ice warning 19:00 1 Jan to 19:00 2 Jan; frost, ice and freezing fog on 2 Jan; milder from 3 Jan. UK: snow warnings for southern England and Wales on 1 Jan, 80 mph gusts; Channel Islands red wind warning. Switzerland: no MeteoSwiss warning found. Belgian air traffic control strike notice runs to 9 Jan, no action found. Not red: routes are disrupted by weather for a day or two, not suspended, and one route stays open. Expect green again from about 3 Jan.",
     sources: [
-      'https://irishtimes.com/ireland/2026/12/30/snowfall-on-irish-peaks-ahead-of-risk-of-rain-and-snow-from-storm-eric-on-new-years-eve',
-      'https://www.irishnews.com/news/uk/snow-and-strong-winds-forecast-for-new-years-day-YJBFGNMDQRNMJE36YR6DMMNJQE/',
-      'https://www.blick.ch/wetter/silvester-wetter-schneefallgrenze-sinkt-unter-1000-meter/f34939p',
+      'https://deeparrival.com/news/storm-eric-new-years-day-january-1-2027-brittany-england-travel/',
+      'https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays',
+      'https://www.tendanceouest.com/actualite-445369-tempete-eric-tous-les-trains-supprimes-en-normandie-vendredi-1er-janvier-pour-garantir-la-securite-des-voyageurs-et-du-personnel',
+      'https://extra.ie/2026/12/31/news/snow-weather-warning-new-years',
+      'https://www.express-gazette.com/climate-environment/storm-eric-brings-snow-and-80mph-gusts-to-parts-of-the-uk-on-new-year-s-day-346229',
     ],
   },
 };
